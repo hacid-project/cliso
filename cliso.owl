@@ -140,6 +140,12 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     
 
 
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
+    
+
+
     <!-- https://w3id.org/cliso/acronym -->
 
     <owl:AnnotationProperty rdf:about="https://w3id.org/cliso/acronym">
