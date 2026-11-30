@@ -26,12 +26,6 @@ vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
 
-skos:ConceptScheme a owl:Class .
-
-skos:definition a owl:AnnotationProperty .
-
-skos:inScheme a owl:ObjectProperty .
-
 dcat:keyword a owl:AnnotationProperty .
 
 dcat:theme a owl:AnnotationProperty .

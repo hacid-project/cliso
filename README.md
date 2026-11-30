@@ -38,8 +38,9 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
 - **Two annotation properties of the top-level** used by the CCKG are now defined here: `cliso:acronym` (a
   sub-property of `skos:altLabel`) and `cliso:componentIdentifier` (the identifier of a component, local to its
   parent in a `dul:hasComponent` hierarchy, e.g. an ensemble member `r1i1p1` of a simulation).
-- The SKOS terms that replace the top-level's (`skos:altLabel`, `skos:definition`, `skos:ConceptScheme`,
-  `skos:inScheme`) are declared, so that data using them stay in OWL 2 DL; SKOS itself is not imported.
+- `skos:altLabel`, the super-property of `cliso:acronym`, is declared as an annotation property; SKOS itself is not
+  imported (it is not OWL 2 DL). The CCKG declares the other SKOS terms it uses, and aligns them to DUL, in its own
+  module (`https://w3id.org/climate-change-kg/onto/skos-dul`).
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
 CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and replaced by it.
