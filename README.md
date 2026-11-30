@@ -39,8 +39,7 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
   sub-property of `skos:altLabel`) and `cliso:componentIdentifier` (the identifier of a component, local to its
   parent in a `dul:hasComponent` hierarchy, e.g. an ensemble member `r1i1p1` of a simulation).
 - The SKOS terms that replace the top-level's (`skos:altLabel`, `skos:definition`, `skos:ConceptScheme`,
-  `skos:inScheme`) are declared, so that data using them stay in OWL 2 DL; SKOS itself is not imported. So is
-  `foaf:name` (an annotation property), which replaces `top:name`.
+  `skos:inScheme`) are declared, so that data using them stay in OWL 2 DL; SKOS itself is not imported.
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
 CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and replaced by it.
