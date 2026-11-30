@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/maintains">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/maintains"/>
+    <rdfs:isDefinedBy>
+      <owl:Ontology rdf:about="https://w3id.org/hacid/onto/ccso">
+        <owl:imports rdf:resource="https://w3id.org/cliso"/>
+        <owl:priorVersion rdf:resource="https://w3id.org/hacid/onto/ccso/2.1/"/>
+        <owl:versionInfo>bridge to CliSO 3.0</owl:versionInfo>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso"/>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-30</dcterms:modified>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dcterms:creator rdf:resource="https://orcid.org/0000-0002-5074-2112"/>
+        <dcterms:creator rdf:resource="https://orcid.org/0000-0003-2928-9496"/>
+        <rdfs:label xml:lang="en">CCSO - Core Climate Services Ontology (deprecated)</rdfs:label>
+        <rdfs:comment xml:lang="en">Deprecated. This module of the HACID ontology network now continues as CliSO: Climate Services Ontology (https://w3id.org/cliso, version 3.0), based directly on DOLCE+DnS Ultralite. This bridge imports it and declares each term of the old namespace (https://w3id.org/hacid/onto/ccso/) deprecated and equivalent to the term that replaces it, so that data and queries that use the old IRIs keep their meaning. Version 2.1 of the module, as it was last published here, is https://w3id.org/hacid/onto/ccso/2.1/.</rdfs:comment>
+      </owl:Ontology>
+    </rdfs:isDefinedBy>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/maintains"/>
+    <rdfs:label xml:lang="en">maintains</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/SharedSocioeconomicPathway">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/SharedSocioeconomicPathway"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/SharedSocioeconomicPathway"/>
+    <rdfs:label xml:lang="en">Shared Socioeconomic Pathway</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/EmissionScenario">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/EmissionScenario"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/EmissionScenario"/>
+    <rdfs:label xml:lang="en">Emission Scenario</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/potentiallyAssertsVulnerabilityToImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/potentiallyAssertsVulnerabilityToImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/potentiallyAssertsVulnerabilityToImpactType"/>
+    <rdfs:label xml:lang="en">potentially asserts vulnerability to impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/EnsembleSimulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/EnsembleSimulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/EnsembleSimulation"/>
+    <rdfs:label xml:lang="en">Ensemble Simulation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Asset">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Asset"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Asset"/>
+    <rdfs:label xml:lang="en">Asset</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isIndicatorOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isIndicatorOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isIndicatorOf"/>
+    <rdfs:label xml:lang="en">is indicator of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasIndicator">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasIndicator"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasIndicator"/>
+    <rdfs:label xml:lang="en">has indicator</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Projection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Projection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Projection"/>
+    <rdfs:label xml:lang="en">Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Request">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Request"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Request"/>
+    <rdfs:label xml:lang="en">Request</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ProjectionTransformation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ProjectionTransformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ProjectionTransformation"/>
+    <rdfs:label xml:lang="en">Projection Transformation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ClimateSimulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ClimateSimulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ClimateSimulation"/>
+    <rdfs:label xml:lang="en">Climate Simulation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/SliceExtraction">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/SliceExtraction"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/SliceExtraction"/>
+    <rdfs:label xml:lang="en">Slice Extraction</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/AssetType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/AssetType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/AssetType"/>
+    <rdfs:label xml:lang="en">Asset Type</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasVulnerability">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasVulnerability"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasVulnerability"/>
+    <rdfs:label xml:lang="en">has vulnerability</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Assessment">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Assessment"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Assessment"/>
+    <rdfs:label xml:lang="en">Assessment</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/EnsembleProjectionProduction">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/EnsembleProjectionProduction"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/EnsembleProjectionProduction"/>
+    <rdfs:label xml:lang="en">Ensemble Projection Production</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/GlobalClimateSimulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/GlobalClimateSimulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/GlobalClimateSimulation"/>
+    <rdfs:label xml:lang="en">Global Climate Simulation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Impact">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Impact"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Impact"/>
+    <rdfs:label xml:lang="en">Impact</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/refersToScenario">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/refersToScenario"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/refersToScenario"/>
+    <rdfs:label xml:lang="en">refers to scenario</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ProjectionProduction">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ProjectionProduction"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ProjectionProduction"/>
+    <rdfs:label xml:lang="en">Projection Production</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Downscaling">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Downscaling"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Downscaling"/>
+    <rdfs:label xml:lang="en">Downscaling</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isDownscalingOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isDownscalingOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isDownscalingOf"/>
+    <rdfs:label xml:lang="en">is downscaling of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isModelUsedBy">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isModelUsedBy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isModelUsedBy"/>
+    <rdfs:label xml:lang="en">is model used by</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isPotentialVulnerabilityTypeOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isPotentialVulnerabilityTypeOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isPotentialVulnerabilityTypeOf"/>
+    <rdfs:label xml:lang="en">is potential vulnerability type of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasPotentiallyImpactedVulnerability">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasPotentiallyImpactedVulnerability"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasPotentiallyImpactedVulnerability"/>
+    <rdfs:label xml:lang="en">has potentially impacted vulnerability</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/IndexComputation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/IndexComputation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/IndexComputation"/>
+    <rdfs:label xml:lang="en">Index Computation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ClimateModelIntercomparisonExperiment">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ClimateModelIntercomparisonExperiment"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ClimateModelIntercomparisonExperiment"/>
+    <rdfs:label xml:lang="en">Climate Model Intercomparison Experiment</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/causesPhenomenaOfType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/causesPhenomenaOfType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/causesPhenomenaOfType"/>
+    <rdfs:label xml:lang="en">causes phenomena of type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isImpactTypeOfAssertedVulnerability">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isImpactTypeOfAssertedVulnerability"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isImpactTypeOfAssertedVulnerability"/>
+    <rdfs:label xml:lang="en">is impact type of asserted vulnerability</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://w3id.org/hacid/onto/ccso/productId">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/productId"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/productId"/>
+    <rdfs:label xml:lang="en">product ID</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isCausedByPhenomenaOfType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isCausedByPhenomenaOfType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isCausedByPhenomenaOfType"/>
+    <rdfs:label xml:lang="en">is caused by phenomena of type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isSufferedImpactOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isSufferedImpactOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isSufferedImpactOf"/>
+    <rdfs:label xml:lang="en">is suffered impact of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/SingleProjection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/SingleProjection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/SingleProjection"/>
+    <rdfs:label xml:lang="en">Single Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/EnsembleProjection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/EnsembleProjection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/EnsembleProjection"/>
+    <rdfs:label xml:lang="en">Ensemble Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ScenarioBasedProjection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ScenarioBasedProjection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ScenarioBasedProjection"/>
+    <rdfs:label xml:lang="en">Scenario Based Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ClimateModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ClimateModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ClimateModel"/>
+    <rdfs:label xml:lang="en">Climate Model</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ConvectionPermittingClimateModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ConvectionPermittingClimateModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ConvectionPermittingClimateModel"/>
+    <rdfs:label xml:lang="en">Convection Permitting Climate Model</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Rescaling">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Rescaling"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Rescaling"/>
+    <rdfs:label xml:lang="en">Rescaling</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isVulnerabilityToImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isVulnerabilityToImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isVulnerabilityToImpactType"/>
+    <rdfs:label xml:lang="en">is vulnerability to impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/potentiallySuffersImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/potentiallySuffersImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/potentiallySuffersImpactType"/>
+    <rdfs:label xml:lang="en">potentially suffers impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isGlobalWarmingLevelReferredBy">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isGlobalWarmingLevelReferredBy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isGlobalWarmingLevelReferredBy"/>
+    <rdfs:label xml:lang="en">is global warming level referred by</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ProbabilisticProjectionProduction">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ProbabilisticProjectionProduction"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ProbabilisticProjectionProduction"/>
+    <rdfs:label xml:lang="en">Probabilistic Projection Production</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isPotentiallySufferedImpactTypeOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isPotentiallySufferedImpactTypeOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isPotentiallySufferedImpactTypeOf"/>
+    <rdfs:label xml:lang="en">is potentially suffered impact type of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/GlobalWarmingLevelBasedProjection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/GlobalWarmingLevelBasedProjection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/GlobalWarmingLevelBasedProjection"/>
+    <rdfs:label xml:lang="en">Global Warming Level Based Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/VulnerabilityType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/VulnerabilityType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/VulnerabilityType"/>
+    <rdfs:label xml:lang="en">Vulnerability Type</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ProbabilisticProjection">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ProbabilisticProjection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ProbabilisticProjection"/>
+    <rdfs:label xml:lang="en">Probabilistic Projection</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ClimatePhenomenon">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ClimatePhenomenon"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ClimatePhenomenon"/>
+    <rdfs:label xml:lang="en">Climate Phenomenon</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ClimatePhenomenonType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ClimatePhenomenonType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ClimatePhenomenonType"/>
+    <rdfs:label xml:lang="en">Climate Phenomenon Type</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasImpact">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasImpact"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasImpact"/>
+    <rdfs:label xml:lang="en">has impact</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/usesModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/usesModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/usesModel"/>
+    <rdfs:label xml:lang="en">uses model</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasPotentialVulnerabilityType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasPotentialVulnerabilityType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasPotentialVulnerabilityType"/>
+    <rdfs:label xml:lang="en">has potential vulnerability type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/LocalClimateModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/LocalClimateModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/LocalClimateModel"/>
+    <rdfs:label xml:lang="en">Local Climate Model</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/SingleProjectionProduction">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/SingleProjectionProduction"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/SingleProjectionProduction"/>
+    <rdfs:label xml:lang="en">Single Projection Production</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/DynamicalDownscaling">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/DynamicalDownscaling"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/DynamicalDownscaling"/>
+    <rdfs:label xml:lang="en">Dynamical Downscaling</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/RegionalClimateModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/RegionalClimateModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/RegionalClimateModel"/>
+    <rdfs:label xml:lang="en">Regional Climate Model</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/suffersImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/suffersImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/suffersImpactType"/>
+    <rdfs:label xml:lang="en">suffers impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/SingleSimulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/SingleSimulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/SingleSimulation"/>
+    <rdfs:label xml:lang="en">Single Simulation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/StatisticalProjectionTransformation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/StatisticalProjectionTransformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/StatisticalProjectionTransformation"/>
+    <rdfs:label xml:lang="en">Statistical Projection Transformation</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/assertsVulnerabilityToImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/assertsVulnerabilityToImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/assertsVulnerabilityToImpactType"/>
+    <rdfs:label xml:lang="en">asserts vulnerability to impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/GlobalClimateModel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/GlobalClimateModel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/GlobalClimateModel"/>
+    <rdfs:label xml:lang="en">Global Climate Model</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isPotentialImpactTypeOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isPotentialImpactTypeOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isPotentialImpactTypeOf"/>
+    <rdfs:label xml:lang="en">is potential impact type of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/StatisticalDownscaling">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/StatisticalDownscaling"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/StatisticalDownscaling"/>
+    <rdfs:label xml:lang="en">Statistical Downscaling</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/GlobalWarmingLevel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/GlobalWarmingLevel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/GlobalWarmingLevel"/>
+    <rdfs:label xml:lang="en">Global Warming Level</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isMaintainedBy">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isMaintainedBy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isMaintainedBy"/>
+    <rdfs:label xml:lang="en">is maintained by</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/PerturbedParameterClimateEnsembleSimulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/PerturbedParameterClimateEnsembleSimulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/PerturbedParameterClimateEnsembleSimulation"/>
+    <rdfs:label xml:lang="en">Perturbed Parameter Climate Ensemble Simulation</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/sufferedImpact">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/sufferedImpact"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/sufferedImpact"/>
+    <rdfs:label xml:lang="en">suffered impact</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasDownscaling">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasDownscaling"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasDownscaling"/>
+    <rdfs:label xml:lang="en">has downscaling</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/HazardType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/HazardType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/HazardType"/>
+    <rdfs:label xml:lang="en">Hazard Type</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Vulnerability">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Vulnerability"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Vulnerability"/>
+    <rdfs:label xml:lang="en">Vulnerability</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/refersToGlobalWarmingLevel">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/refersToGlobalWarmingLevel"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/refersToGlobalWarmingLevel"/>
+    <rdfs:label xml:lang="en">refers to global warming level</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Aggregation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Aggregation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Aggregation"/>
+    <rdfs:label xml:lang="en">Aggregation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/GreenhouseGasConcentrationPathway">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/GreenhouseGasConcentrationPathway"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/GreenhouseGasConcentrationPathway"/>
+    <rdfs:label xml:lang="en">Greenhouse Gas Concentration Pathway</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/ImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/ImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/ImpactType"/>
+    <rdfs:label xml:lang="en">Impact Type</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://w3id.org/hacid/onto/ccso/Simulation">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/Simulation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentClass rdf:resource="https://w3id.org/cliso/Simulation"/>
+    <rdfs:label xml:lang="en">Simulation</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isVulnerabilityOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isVulnerabilityOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isVulnerabilityOf"/>
+    <rdfs:label xml:lang="en">is vulnerability of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/hasPotentialImpactType">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/hasPotentialImpactType"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/hasPotentialImpactType"/>
+    <rdfs:label xml:lang="en">has potential impact type</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isSufferedImpactTypeOf">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isSufferedImpactTypeOf"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isSufferedImpactTypeOf"/>
+    <rdfs:label xml:lang="en">is suffered impact type of</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/hacid/onto/ccso/isScenarioReferredBy">
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/cliso/isScenarioReferredBy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/hacid/onto/ccso"/>
+    <owl:equivalentProperty rdf:resource="https://w3id.org/cliso/isScenarioReferredBy"/>
+    <rdfs:label xml:lang="en">is scenario referred by</rdfs:label>
+  </owl:ObjectProperty>
+</rdf:RDF>

@@ -1,0 +1,573 @@
+@prefix cliso: <https://w3id.org/cliso/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix oldccso: <https://w3id.org/hacid/onto/ccso/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+oldccso:Aggregation a owl:Class ;
+    rdfs:label "Aggregation"@en ;
+    dcterms:isReplacedBy cliso:Aggregation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Aggregation .
+
+oldccso:Assessment a owl:Class ;
+    rdfs:label "Assessment"@en ;
+    dcterms:isReplacedBy cliso:Assessment ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Assessment .
+
+oldccso:Asset a owl:Class ;
+    rdfs:label "Asset"@en ;
+    dcterms:isReplacedBy cliso:Asset ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Asset .
+
+oldccso:AssetType a owl:Class ;
+    rdfs:label "Asset Type"@en ;
+    dcterms:isReplacedBy cliso:AssetType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:AssetType .
+
+oldccso:ClimateModel a owl:Class ;
+    rdfs:label "Climate Model"@en ;
+    dcterms:isReplacedBy cliso:ClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ClimateModel .
+
+oldccso:ClimateModelIntercomparisonExperiment a owl:Class ;
+    rdfs:label "Climate Model Intercomparison Experiment"@en ;
+    dcterms:isReplacedBy cliso:ClimateModelIntercomparisonExperiment ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ClimateModelIntercomparisonExperiment .
+
+oldccso:ClimatePhenomenon a owl:Class ;
+    rdfs:label "Climate Phenomenon"@en ;
+    dcterms:isReplacedBy cliso:ClimatePhenomenon ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ClimatePhenomenon .
+
+oldccso:ClimatePhenomenonType a owl:Class ;
+    rdfs:label "Climate Phenomenon Type"@en ;
+    dcterms:isReplacedBy cliso:ClimatePhenomenonType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ClimatePhenomenonType .
+
+oldccso:ClimateSimulation a owl:Class ;
+    rdfs:label "Climate Simulation"@en ;
+    dcterms:isReplacedBy cliso:ClimateSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ClimateSimulation .
+
+oldccso:ConvectionPermittingClimateModel a owl:Class ;
+    rdfs:label "Convection Permitting Climate Model"@en ;
+    dcterms:isReplacedBy cliso:ConvectionPermittingClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ConvectionPermittingClimateModel .
+
+oldccso:Downscaling a owl:Class ;
+    rdfs:label "Downscaling"@en ;
+    dcterms:isReplacedBy cliso:Downscaling ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Downscaling .
+
+oldccso:DynamicalDownscaling a owl:Class ;
+    rdfs:label "Dynamical Downscaling"@en ;
+    dcterms:isReplacedBy cliso:DynamicalDownscaling ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:DynamicalDownscaling .
+
+oldccso:EmissionScenario a owl:Class ;
+    rdfs:label "Emission Scenario"@en ;
+    dcterms:isReplacedBy cliso:EmissionScenario ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:EmissionScenario .
+
+oldccso:EnsembleProjection a owl:Class ;
+    rdfs:label "Ensemble Projection"@en ;
+    dcterms:isReplacedBy cliso:EnsembleProjection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:EnsembleProjection .
+
+oldccso:EnsembleProjectionProduction a owl:Class ;
+    rdfs:label "Ensemble Projection Production"@en ;
+    dcterms:isReplacedBy cliso:EnsembleProjectionProduction ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:EnsembleProjectionProduction .
+
+oldccso:EnsembleSimulation a owl:Class ;
+    rdfs:label "Ensemble Simulation"@en ;
+    dcterms:isReplacedBy cliso:EnsembleSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:EnsembleSimulation .
+
+oldccso:GlobalClimateModel a owl:Class ;
+    rdfs:label "Global Climate Model"@en ;
+    dcterms:isReplacedBy cliso:GlobalClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:GlobalClimateModel .
+
+oldccso:GlobalClimateSimulation a owl:Class ;
+    rdfs:label "Global Climate Simulation"@en ;
+    dcterms:isReplacedBy cliso:GlobalClimateSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:GlobalClimateSimulation .
+
+oldccso:GlobalWarmingLevel a owl:Class ;
+    rdfs:label "Global Warming Level"@en ;
+    dcterms:isReplacedBy cliso:GlobalWarmingLevel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:GlobalWarmingLevel .
+
+oldccso:GlobalWarmingLevelBasedProjection a owl:Class ;
+    rdfs:label "Global Warming Level Based Projection"@en ;
+    dcterms:isReplacedBy cliso:GlobalWarmingLevelBasedProjection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:GlobalWarmingLevelBasedProjection .
+
+oldccso:GreenhouseGasConcentrationPathway a owl:Class ;
+    rdfs:label "Greenhouse Gas Concentration Pathway"@en ;
+    dcterms:isReplacedBy cliso:GreenhouseGasConcentrationPathway ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:GreenhouseGasConcentrationPathway .
+
+oldccso:HazardType a owl:Class ;
+    rdfs:label "Hazard Type"@en ;
+    dcterms:isReplacedBy cliso:HazardType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:HazardType .
+
+oldccso:Impact a owl:Class ;
+    rdfs:label "Impact"@en ;
+    dcterms:isReplacedBy cliso:Impact ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Impact .
+
+oldccso:ImpactType a owl:Class ;
+    rdfs:label "Impact Type"@en ;
+    dcterms:isReplacedBy cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ImpactType .
+
+oldccso:IndexComputation a owl:Class ;
+    rdfs:label "Index Computation"@en ;
+    dcterms:isReplacedBy cliso:IndexComputation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:IndexComputation .
+
+oldccso:LocalClimateModel a owl:Class ;
+    rdfs:label "Local Climate Model"@en ;
+    dcterms:isReplacedBy cliso:LocalClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:LocalClimateModel .
+
+oldccso:PerturbedParameterClimateEnsembleSimulation a owl:Class ;
+    rdfs:label "Perturbed Parameter Climate Ensemble Simulation"@en ;
+    dcterms:isReplacedBy cliso:PerturbedParameterClimateEnsembleSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:PerturbedParameterClimateEnsembleSimulation .
+
+oldccso:ProbabilisticProjection a owl:Class ;
+    rdfs:label "Probabilistic Projection"@en ;
+    dcterms:isReplacedBy cliso:ProbabilisticProjection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ProbabilisticProjection .
+
+oldccso:ProbabilisticProjectionProduction a owl:Class ;
+    rdfs:label "Probabilistic Projection Production"@en ;
+    dcterms:isReplacedBy cliso:ProbabilisticProjectionProduction ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ProbabilisticProjectionProduction .
+
+oldccso:Projection a owl:Class ;
+    rdfs:label "Projection"@en ;
+    dcterms:isReplacedBy cliso:Projection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Projection .
+
+oldccso:ProjectionProduction a owl:Class ;
+    rdfs:label "Projection Production"@en ;
+    dcterms:isReplacedBy cliso:ProjectionProduction ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ProjectionProduction .
+
+oldccso:ProjectionTransformation a owl:Class ;
+    rdfs:label "Projection Transformation"@en ;
+    dcterms:isReplacedBy cliso:ProjectionTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ProjectionTransformation .
+
+oldccso:RegionalClimateModel a owl:Class ;
+    rdfs:label "Regional Climate Model"@en ;
+    dcterms:isReplacedBy cliso:RegionalClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:RegionalClimateModel .
+
+oldccso:Request a owl:Class ;
+    rdfs:label "Request"@en ;
+    dcterms:isReplacedBy cliso:Request ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Request .
+
+oldccso:Rescaling a owl:Class ;
+    rdfs:label "Rescaling"@en ;
+    dcterms:isReplacedBy cliso:Rescaling ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Rescaling .
+
+oldccso:ScenarioBasedProjection a owl:Class ;
+    rdfs:label "Scenario Based Projection"@en ;
+    dcterms:isReplacedBy cliso:ScenarioBasedProjection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:ScenarioBasedProjection .
+
+oldccso:SharedSocioeconomicPathway a owl:Class ;
+    rdfs:label "Shared Socioeconomic Pathway"@en ;
+    dcterms:isReplacedBy cliso:SharedSocioeconomicPathway ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:SharedSocioeconomicPathway .
+
+oldccso:Simulation a owl:Class ;
+    rdfs:label "Simulation"@en ;
+    dcterms:isReplacedBy cliso:Simulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Simulation .
+
+oldccso:SingleProjection a owl:Class ;
+    rdfs:label "Single Projection"@en ;
+    dcterms:isReplacedBy cliso:SingleProjection ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:SingleProjection .
+
+oldccso:SingleProjectionProduction a owl:Class ;
+    rdfs:label "Single Projection Production"@en ;
+    dcterms:isReplacedBy cliso:SingleProjectionProduction ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:SingleProjectionProduction .
+
+oldccso:SingleSimulation a owl:Class ;
+    rdfs:label "Single Simulation"@en ;
+    dcterms:isReplacedBy cliso:SingleSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:SingleSimulation .
+
+oldccso:SliceExtraction a owl:Class ;
+    rdfs:label "Slice Extraction"@en ;
+    dcterms:isReplacedBy cliso:SliceExtraction ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:SliceExtraction .
+
+oldccso:StatisticalDownscaling a owl:Class ;
+    rdfs:label "Statistical Downscaling"@en ;
+    dcterms:isReplacedBy cliso:StatisticalDownscaling ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:StatisticalDownscaling .
+
+oldccso:StatisticalProjectionTransformation a owl:Class ;
+    rdfs:label "Statistical Projection Transformation"@en ;
+    dcterms:isReplacedBy cliso:StatisticalProjectionTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:StatisticalProjectionTransformation .
+
+oldccso:Vulnerability a owl:Class ;
+    rdfs:label "Vulnerability"@en ;
+    dcterms:isReplacedBy cliso:Vulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:Vulnerability .
+
+oldccso:VulnerabilityType a owl:Class ;
+    rdfs:label "Vulnerability Type"@en ;
+    dcterms:isReplacedBy cliso:VulnerabilityType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentClass cliso:VulnerabilityType .
+
+oldccso:assertsVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "asserts vulnerability to impact type"@en ;
+    dcterms:isReplacedBy cliso:assertsVulnerabilityToImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:assertsVulnerabilityToImpactType .
+
+oldccso:causesPhenomenaOfType a owl:ObjectProperty ;
+    rdfs:label "causes phenomena of type"@en ;
+    dcterms:isReplacedBy cliso:causesPhenomenaOfType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:causesPhenomenaOfType .
+
+oldccso:hasDownscaling a owl:ObjectProperty ;
+    rdfs:label "has downscaling"@en ;
+    dcterms:isReplacedBy cliso:hasDownscaling ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasDownscaling .
+
+oldccso:hasImpact a owl:ObjectProperty ;
+    rdfs:label "has impact"@en ;
+    dcterms:isReplacedBy cliso:hasImpact ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasImpact .
+
+oldccso:hasIndicator a owl:ObjectProperty ;
+    rdfs:label "has indicator"@en ;
+    dcterms:isReplacedBy cliso:hasIndicator ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasIndicator .
+
+oldccso:hasPotentialImpactType a owl:ObjectProperty ;
+    rdfs:label "has potential impact type"@en ;
+    dcterms:isReplacedBy cliso:hasPotentialImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasPotentialImpactType .
+
+oldccso:hasPotentialVulnerabilityType a owl:ObjectProperty ;
+    rdfs:label "has potential vulnerability type"@en ;
+    dcterms:isReplacedBy cliso:hasPotentialVulnerabilityType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasPotentialVulnerabilityType .
+
+oldccso:hasPotentiallyImpactedVulnerability a owl:ObjectProperty ;
+    rdfs:label "has potentially impacted vulnerability"@en ;
+    dcterms:isReplacedBy cliso:hasPotentiallyImpactedVulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasPotentiallyImpactedVulnerability .
+
+oldccso:hasVulnerability a owl:ObjectProperty ;
+    rdfs:label "has vulnerability"@en ;
+    dcterms:isReplacedBy cliso:hasVulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:hasVulnerability .
+
+oldccso:isCausedByPhenomenaOfType a owl:ObjectProperty ;
+    rdfs:label "is caused by phenomena of type"@en ;
+    dcterms:isReplacedBy cliso:isCausedByPhenomenaOfType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isCausedByPhenomenaOfType .
+
+oldccso:isDownscalingOf a owl:ObjectProperty ;
+    rdfs:label "is downscaling of"@en ;
+    dcterms:isReplacedBy cliso:isDownscalingOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isDownscalingOf .
+
+oldccso:isGlobalWarmingLevelReferredBy a owl:ObjectProperty ;
+    rdfs:label "is global warming level referred by"@en ;
+    dcterms:isReplacedBy cliso:isGlobalWarmingLevelReferredBy ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isGlobalWarmingLevelReferredBy .
+
+oldccso:isImpactTypeOfAssertedVulnerability a owl:ObjectProperty ;
+    rdfs:label "is impact type of asserted vulnerability"@en ;
+    dcterms:isReplacedBy cliso:isImpactTypeOfAssertedVulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isImpactTypeOfAssertedVulnerability .
+
+oldccso:isIndicatorOf a owl:ObjectProperty ;
+    rdfs:label "is indicator of"@en ;
+    dcterms:isReplacedBy cliso:isIndicatorOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isIndicatorOf .
+
+oldccso:isMaintainedBy a owl:ObjectProperty ;
+    rdfs:label "is maintained by"@en ;
+    dcterms:isReplacedBy cliso:isMaintainedBy ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isMaintainedBy .
+
+oldccso:isModelUsedBy a owl:ObjectProperty ;
+    rdfs:label "is model used by"@en ;
+    dcterms:isReplacedBy cliso:isModelUsedBy ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isModelUsedBy .
+
+oldccso:isPotentialImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potential impact type of"@en ;
+    dcterms:isReplacedBy cliso:isPotentialImpactTypeOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isPotentialImpactTypeOf .
+
+oldccso:isPotentialVulnerabilityTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potential vulnerability type of"@en ;
+    dcterms:isReplacedBy cliso:isPotentialVulnerabilityTypeOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isPotentialVulnerabilityTypeOf .
+
+oldccso:isPotentiallySufferedImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potentially suffered impact type of"@en ;
+    dcterms:isReplacedBy cliso:isPotentiallySufferedImpactTypeOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isPotentiallySufferedImpactTypeOf .
+
+oldccso:isScenarioReferredBy a owl:ObjectProperty ;
+    rdfs:label "is scenario referred by"@en ;
+    dcterms:isReplacedBy cliso:isScenarioReferredBy ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isScenarioReferredBy .
+
+oldccso:isSufferedImpactOf a owl:ObjectProperty ;
+    rdfs:label "is suffered impact of"@en ;
+    dcterms:isReplacedBy cliso:isSufferedImpactOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isSufferedImpactOf .
+
+oldccso:isSufferedImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is suffered impact type of"@en ;
+    dcterms:isReplacedBy cliso:isSufferedImpactTypeOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isSufferedImpactTypeOf .
+
+oldccso:isVulnerabilityOf a owl:ObjectProperty ;
+    rdfs:label "is vulnerability of"@en ;
+    dcterms:isReplacedBy cliso:isVulnerabilityOf ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isVulnerabilityOf .
+
+oldccso:isVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "is vulnerability to impact type"@en ;
+    dcterms:isReplacedBy cliso:isVulnerabilityToImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:isVulnerabilityToImpactType .
+
+oldccso:maintains a owl:ObjectProperty ;
+    rdfs:label "maintains"@en ;
+    dcterms:isReplacedBy cliso:maintains ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:maintains .
+
+oldccso:potentiallyAssertsVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "potentially asserts vulnerability to impact type"@en ;
+    dcterms:isReplacedBy cliso:potentiallyAssertsVulnerabilityToImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:potentiallyAssertsVulnerabilityToImpactType .
+
+oldccso:potentiallySuffersImpactType a owl:ObjectProperty ;
+    rdfs:label "potentially suffers impact type"@en ;
+    dcterms:isReplacedBy cliso:potentiallySuffersImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:potentiallySuffersImpactType .
+
+oldccso:productId a owl:DatatypeProperty ;
+    rdfs:label "product ID"@en ;
+    dcterms:isReplacedBy cliso:productId ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:productId .
+
+oldccso:refersToGlobalWarmingLevel a owl:ObjectProperty ;
+    rdfs:label "refers to global warming level"@en ;
+    dcterms:isReplacedBy cliso:refersToGlobalWarmingLevel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:refersToGlobalWarmingLevel .
+
+oldccso:refersToScenario a owl:ObjectProperty ;
+    rdfs:label "refers to scenario"@en ;
+    dcterms:isReplacedBy cliso:refersToScenario ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:refersToScenario .
+
+oldccso:sufferedImpact a owl:ObjectProperty ;
+    rdfs:label "suffered impact"@en ;
+    dcterms:isReplacedBy cliso:sufferedImpact ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:sufferedImpact .
+
+oldccso:suffersImpactType a owl:ObjectProperty ;
+    rdfs:label "suffers impact type"@en ;
+    dcterms:isReplacedBy cliso:suffersImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:suffersImpactType .
+
+oldccso:usesModel a owl:ObjectProperty ;
+    rdfs:label "uses model"@en ;
+    dcterms:isReplacedBy cliso:usesModel ;
+    rdfs:isDefinedBy <https://w3id.org/hacid/onto/ccso> ;
+    owl:deprecated true ;
+    owl:equivalentProperty cliso:usesModel .
+
+<https://w3id.org/hacid/onto/ccso> a owl:Ontology ;
+    rdfs:label "CCSO - Core Climate Services Ontology (deprecated)"@en ;
+    dcterms:creator <https://orcid.org/0000-0002-5074-2112>,
+        <https://orcid.org/0000-0003-2928-9496> ;
+    dcterms:isReplacedBy <https://w3id.org/cliso> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-30"^^xsd:date ;
+    rdfs:comment "Deprecated. This module of the HACID ontology network now continues as CliSO: Climate Services Ontology (https://w3id.org/cliso, version 3.0), based directly on DOLCE+DnS Ultralite. This bridge imports it and declares each term of the old namespace (https://w3id.org/hacid/onto/ccso/) deprecated and equivalent to the term that replaces it, so that data and queries that use the old IRIs keep their meaning. Version 2.1 of the module, as it was last published here, is https://w3id.org/hacid/onto/ccso/2.1/."@en ;
+    owl:deprecated true ;
+    owl:imports <https://w3id.org/cliso> ;
+    owl:priorVersion <https://w3id.org/hacid/onto/ccso/2.1/> ;
+    owl:versionInfo "bridge to CliSO 3.0" .
+

@@ -1,0 +1,678 @@
+@prefix cliso: <https://w3id.org/cliso/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix vds: <https://w3id.org/vds/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:replaces a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+skos:ConceptScheme a owl:Class .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:inScheme a owl:ObjectProperty .
+
+dcat:keyword a owl:AnnotationProperty .
+
+dcat:theme a owl:AnnotationProperty .
+
+prov:wasDerivedFrom a owl:AnnotationProperty .
+
+prov:wasRevisionOf a owl:AnnotationProperty .
+
+cliso:Aggregation a owl:Class ;
+    rdfs:label "Aggregation"@en ;
+    rdfs:comment "A type of projection rescaling in which one or more of the independent variables are rescaled to a lower accuracy and the new values of the dependent variables are computed by aggregation."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Rescaling .
+
+cliso:Assessment a owl:Class ;
+    rdfs:label "Assessment"@en ;
+    rdfs:comment "The assessment of a climate change related issue."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
+cliso:ClimateModelIntercomparisonExperiment a owl:Class ;
+    rdfs:label "Climate Model Intercomparison Experiment"@en ;
+    rdfs:comment "A set of simulations run with the same constraints, using multiple models."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateSimulation,
+        cliso:EnsembleProjectionProduction,
+        cliso:EnsembleSimulation .
+
+cliso:ConvectionPermittingClimateModel a owl:Class ;
+    rdfs:label "Convection Permitting Climate Model"@en ;
+    rdfs:comment "A local climate model permitting the simulation of convection."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:LocalClimateModel .
+
+cliso:DynamicalDownscaling a owl:Class ;
+    rdfs:label "Dynamical Downscaling"@en ;
+    rdfs:comment "A simulation using as constraint the output of another simulation, run at a coarser granularity (with typically broader coverage): e.g., a regional simulation run using as constraint the output a global simulation."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateSimulation,
+        cliso:Downscaling .
+
+cliso:EnsembleProjection a owl:Class ;
+    rdfs:label "Ensemble Projection"@en ;
+    rdfs:comment "A climate projection composed of multiple single projections, corresponding to different assumptions. They still have aspects in common, usually the same spacetime coverage and resolution, possibly some constraints or the general production method (e.g., a specific model)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Projection .
+
+cliso:GlobalClimateModel a owl:Class ;
+    rdfs:label "Global Climate Model"@en ;
+    rdfs:comment "A climate model meant to be used to simulate climate at global (Earth) scale."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateModel .
+
+cliso:GlobalClimateSimulation a owl:Class ;
+    rdfs:label "Global Climate Simulation"@en ;
+    rdfs:comment "A climate simulation run at global scale, i.e. for all the surface of Earth."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateSimulation .
+
+cliso:GlobalWarmingLevelBasedProjection a owl:Class ;
+    rdfs:label "Global Warming Level Based Projection"@en ;
+    rdfs:comment "A climate projection that is located in time with the period in which the global warming level (GWL) is predicted to reach a certain value. The values of the time variable are thus relative to that event, rather than being absolute."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Projection .
+
+cliso:GreenhouseGasConcentrationPathway a owl:Class ;
+    rdfs:label "Greenhouse Gas Concentration Pathway"@en ;
+    rdfs:comment "These pathways are used to model and predict the impacts of different levels of greenhouse gas emissions on the climate system. They are essential for understanding how different emissions scenarios might influence global temperatures, climate patterns, and related environmental changes."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:EmissionScenario .
+
+cliso:IndexComputation a owl:Class ;
+    rdfs:label "Index Computation"@en ;
+    rdfs:comment "A projection transformation such that the dependent variables of the output projection are indices computed on the dependent variables of the input projection."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionTransformation .
+
+cliso:PerturbedParameterClimateEnsembleSimulation a owl:Class ;
+    rdfs:label "Perturbed Parameter Climate Ensemble Simulation"@en ;
+    rdfs:comment "A set of simulations run with the same model and common constraints, variating the values of some parameters."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateSimulation,
+        cliso:EnsembleProjectionProduction,
+        cliso:EnsembleSimulation .
+
+cliso:ProbabilisticProjection a owl:Class ;
+    rdfs:label "Probabilistic Projection"@en ;
+    rdfs:comment "A climate projection containing a probability distribution of values for each point in space-time. Such distribution may be represented in multiple ways, including the probability density function (PDF) and the cumulative distribution function (CDF)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Projection .
+
+cliso:ProbabilisticProjectionProduction a owl:Class ;
+    rdfs:label "Probabilistic Projection Production"@en ;
+    rdfs:comment "A process that generates a probabilistic climate projection."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionProduction .
+
+cliso:RegionalClimateModel a owl:Class ;
+    rdfs:label "Regional Climate Model"@en ;
+    rdfs:comment "A climate model meant to be used to simulate climate at regional scale."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateModel .
+
+cliso:Request a owl:Class ;
+    rdfs:label "Request"@en ;
+    rdfs:comment "A request (of information) concerning a climate change related issue."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
+cliso:ScenarioBasedProjection a owl:Class ;
+    rdfs:label "Scenario Based Projection"@en ;
+    rdfs:comment "A climate projection (for the future) associated with a certain emission scenario."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Projection .
+
+cliso:SharedSocioeconomicPathway a owl:Class ;
+    rdfs:label "Shared Socioeconomic Pathway"@en ;
+    rdfs:comment "Shared socio-economic Pathways (SSPs) are scenarios developed to describe different trajectories of socioeconomic development, which can influence future greenhouse gas emissions and the ability of societies to mitigate and adapt to climate change. The SSPs are used in climate modeling to explore the interactions between socioeconomic factors, emissions pathways, and climate impacts."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:EmissionScenario .
+
+cliso:SingleProjection a owl:Class ;
+    rdfs:label "Single Projection"@en ;
+    rdfs:comment "A climate projection containing definite values for each point in space-time (its only independent variables are spatio-temporal), in contrast with ensemble projections and probabilistic projections."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Projection .
+
+cliso:SliceExtraction a owl:Class ;
+    rdfs:label "Slice Extraction"@en ;
+    rdfs:comment "A type of projection rescaling in which one or more of the independent variables are rescaled so that the (possibly aggregated) value of some independent variable conform to some criteria (e.g., the time slice of a dataset such that the global warming level is 2°C)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Rescaling .
+
+cliso:StatisticalDownscaling a owl:Class ;
+    rdfs:label "Statistical Downscaling"@en ;
+    rdfs:comment "A statistical process taking as input a climate projection and producing as output a new climate projection having accuracy (usually in respect to the geodetic dimension)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Downscaling,
+        cliso:StatisticalProjectionTransformation .
+
+cliso:acronym a owl:AnnotationProperty ;
+    rdfs:label "acronym"@en,
+        "acronimo"@it ;
+    rdfs:comment "A value for the acronym that is used for referring to an entity."@en,
+        "Un valore per l'acronimo utilizzato per fare riferimento a un'entità."@it ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subPropertyOf skos:altLabel ;
+    prov:wasDerivedFrom <https://w3id.org/hacid/onto/top-level/acronym> .
+
+cliso:assertsVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "asserts vulnerability to impact type"@en ;
+    rdfs:comment "Associates a vulnerability with an impact type that the vulnerability asserts."@en ;
+    rdfs:domain cliso:Vulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:associatedWith .
+
+cliso:causesPhenomenaOfType a owl:ObjectProperty ;
+    rdfs:label "causes phenomena of type"@en ;
+    rdfs:comment "Associates two types of phenomena that can be causally related, the first causing the second."@en ;
+    rdfs:domain cliso:ClimatePhenomenonType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ClimatePhenomenonType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:isCausedByPhenomenaOfType .
+
+cliso:componentIdentifier a owl:AnnotationProperty ;
+    rdfs:label "component identifier"@en ;
+    rdfs:comment "The literal value of an identifier, local to the parent entity in a dul:hasComponent hierarchy. It is well defined if and only if the subject entity has a single parent."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    prov:wasDerivedFrom <https://w3id.org/hacid/onto/top-level/componentIdentifier> .
+
+cliso:hasDownscaling a owl:ObjectProperty ;
+    rdfs:label "has downscaling"@en ;
+    rdfs:comment "The property that allows one to assert that the output of a climate projection production (e.g., a climate simulation) has been used for a downscaling."@en ;
+    rdfs:domain cliso:ProjectionProduction ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Downscaling ;
+    rdfs:subPropertyOf dul:precedes ;
+    owl:inverseOf cliso:isDownscalingOf .
+
+cliso:hasImpact a owl:ObjectProperty ;
+    rdfs:label "has impact"@en ;
+    rdfs:comment "Associates a climate phenomenon with its impact on some asset."@en ;
+    rdfs:domain cliso:ClimatePhenomenon ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Impact ;
+    rdfs:subPropertyOf dul:hasSetting .
+
+cliso:hasIndicator a owl:ObjectProperty ;
+    rdfs:label "has indicator"@en ;
+    rdfs:comment "Associates a hazard type to a variable that is a relevant indicator for it."@en ;
+    rdfs:domain cliso:HazardType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range vds:Variable ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:isIndicatorOf .
+
+cliso:hasPotentialImpactType a owl:ObjectProperty ;
+    rdfs:label "has potential impact type"@en ;
+    rdfs:comment "Associates a hazard type with an impact type that phenomena of that type can potentially cause."@en ;
+    rdfs:domain cliso:HazardType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:isPotentialImpactTypeOf .
+
+cliso:hasPotentialVulnerabilityType a owl:ObjectProperty ;
+    rdfs:label "has potential vulnerability type"@en ;
+    rdfs:comment "Associates an asset type with a type of vulnerability that assets of that type can potentially have."@en ;
+    rdfs:domain cliso:AssetType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:VulnerabilityType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:isPotentialVulnerabilityTypeOf .
+
+cliso:hasPotentiallyImpactedVulnerability a owl:ObjectProperty ;
+    rdfs:label "has potentially impacted vulnerability"@en ;
+    rdfs:comment "Associates an impact type with a vulnerability that is a vulnerability to impacts of that type."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Vulnerability ;
+    rdfs:subPropertyOf dul:associatedWith ;
+    owl:inverseOf cliso:isVulnerabilityToImpactType .
+
+cliso:hasVulnerability a owl:ObjectProperty ;
+    rdfs:label "has vulnerability"@en ;
+    rdfs:comment "Associates an asset with one of its vulnerabilities."@en ;
+    rdfs:domain cliso:Asset ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Vulnerability ;
+    rdfs:subPropertyOf dul:hasSetting ;
+    owl:inverseOf cliso:isVulnerabilityOf .
+
+cliso:isGlobalWarmingLevelReferredBy a owl:ObjectProperty ;
+    rdfs:label "is global warming level referred by"@en ;
+    rdfs:comment "The object property that allows a global warming level to be referred by an entity."@en ;
+    rdfs:domain cliso:GlobalWarmingLevel ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range dul:Entity ;
+    rdfs:subPropertyOf dul:describes ;
+    owl:inverseOf cliso:refersToGlobalWarmingLevel .
+
+cliso:isImpactTypeOfAssertedVulnerability a owl:ObjectProperty ;
+    rdfs:label "is impact type of asserted vulnerability"@en ;
+    rdfs:comment "Associates an impact type with a type of vulnerability whose classified vulnerabilities potentially assert vulnerability to impacts of that type."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:VulnerabilityType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:potentiallyAssertsVulnerabilityToImpactType .
+
+cliso:isMaintainedBy a owl:ObjectProperty ;
+    rdfs:label "is maintained by"@en ;
+    rdfs:comment "The relation that allows to link an object to a maintainer."@en ;
+    rdfs:domain dul:Entity ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range dul:Agent ;
+    rdfs:subPropertyOf dul:associatedWith ;
+    owl:inverseOf cliso:maintains .
+
+cliso:isModelUsedBy a owl:ObjectProperty ;
+    rdfs:label "is model used by"@en ;
+    rdfs:comment "The property that allows one to assert that a climate model is used by an experiment to simulate the behavior and evolution of the Earth’s climate system over a specified period."@en ;
+    rdfs:domain cliso:ClimateModel ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ClimateSimulation ;
+    rdfs:subPropertyOf dul:isParticipantIn ;
+    owl:inverseOf cliso:usesModel .
+
+cliso:isPotentiallySufferedImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potentially suffered impact type of"@en ;
+    rdfs:comment "Associates an impact type with an asset type whose assets can potentially suffer impacts of that type."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:AssetType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept ;
+    owl:inverseOf cliso:potentiallySuffersImpactType .
+
+cliso:isScenarioReferredBy a owl:ObjectProperty ;
+    rdfs:label "is scenario referred by"@en ;
+    rdfs:comment "The object property that allows a scenario to be referred by an entity (e.g., a projection production or a projection) framed by its assumptions."@en ;
+    rdfs:domain cliso:EmissionScenario ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range dul:Entity ;
+    rdfs:subPropertyOf dul:describes ;
+    owl:inverseOf cliso:refersToScenario .
+
+cliso:isSufferedImpactOf a owl:ObjectProperty ;
+    rdfs:label "is suffered impact of"@en ;
+    rdfs:comment "Associates an impact with the asset that suffered it."@en ;
+    rdfs:domain cliso:Impact ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Asset ;
+    rdfs:subPropertyOf dul:isSettingFor ;
+    owl:inverseOf cliso:sufferedImpact .
+
+cliso:isSufferedImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is suffered impact type of"@en ;
+    rdfs:comment "Associates a type of impact with an asset that suffers impacts of that type."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Asset ;
+    rdfs:subPropertyOf dul:associatedWith ;
+    owl:inverseOf cliso:suffersImpactType .
+
+cliso:productId a owl:DatatypeProperty ;
+    rdfs:label "product ID"@en ;
+    rdfs:comment "An identifier associated to a specific projection in the context of its production (e.g., a simulation having multiple outputs)."@en ;
+    rdfs:domain cliso:Projection ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range xsd:string .
+
+skos:altLabel a owl:AnnotationProperty .
+
+cliso:LocalClimateModel a owl:Class ;
+    rdfs:label "Local Climate Model"@en ;
+    rdfs:comment "A climate model meant to be used to simulate climate at local scale."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimateModel .
+
+cliso:SingleProjectionProduction a owl:Class ;
+    rdfs:label "Single Projection Production"@en ;
+    rdfs:comment "A process that generates a single climate projection."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionProduction .
+
+cliso:SingleSimulation a owl:Class ;
+    rdfs:label "Single Simulation"@en ;
+    rdfs:comment "A simulation that is a single run of a model with well specified parameters and conditions."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Simulation,
+        cliso:SingleProjectionProduction .
+
+cliso:StatisticalProjectionTransformation a owl:Class ;
+    rdfs:label "Statistical Projection Transformation"@en ;
+    rdfs:comment "A projection transformation performed with statistical methods. This is a catch all definition to distinguish from model-based transformations (e.g., a dynamical downscaling based on a regional climate model)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionTransformation .
+
+cliso:isCausedByPhenomenaOfType a owl:ObjectProperty ;
+    rdfs:label "is caused by phenomena of type"@en ;
+    rdfs:comment "Associates two types of phenomena that can be causally related, the second causing the first."@en ;
+    rdfs:domain cliso:ClimatePhenomenonType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ClimatePhenomenonType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:isIndicatorOf a owl:ObjectProperty ;
+    rdfs:label "is indicator of"@en ;
+    rdfs:comment "Indicates that a variable is a relevant indicator for a hazard type."@en ;
+    rdfs:domain vds:Variable ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:HazardType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:isPotentialImpactTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potential impact type of"@en ;
+    rdfs:comment "Associates an impact type with a hazard type whose phenomena can potentially cause impacts of that type."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:HazardType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:isPotentialVulnerabilityTypeOf a owl:ObjectProperty ;
+    rdfs:label "is potential vulnerability type of"@en ;
+    rdfs:comment "Associates a type of vulnerability with an asset type whose assets can potentially have vulnerabilities of that type."@en ;
+    rdfs:domain cliso:VulnerabilityType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:AssetType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:isVulnerabilityOf a owl:ObjectProperty ;
+    rdfs:label "is vulnerability of"@en ;
+    rdfs:comment "Associates a vulnerability with the asset that has it."@en ;
+    rdfs:domain cliso:Vulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Asset ;
+    rdfs:subPropertyOf dul:isSettingFor .
+
+cliso:isVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "is vulnerability to impact type"@en ;
+    rdfs:comment "Associates a vulnerability with an impact type to which it is a vulnerability."@en ;
+    rdfs:domain cliso:Vulnerability ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:associatedWith .
+
+cliso:maintains a owl:ObjectProperty ;
+    rdfs:label "maintains"@en ;
+    rdfs:comment "The relation that allows to link a maintainer to an object it maintains."@en ;
+    rdfs:domain dul:Agent ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range dul:Entity ;
+    rdfs:subPropertyOf dul:associatedWith .
+
+cliso:potentiallyAssertsVulnerabilityToImpactType a owl:ObjectProperty ;
+    rdfs:label "potentially asserts vulnerability to impact type"@en ;
+    rdfs:comment "Associates a type of vulnerability with an impact type that is potentially asserted in the classified vulnerabilities."@en ;
+    rdfs:domain cliso:VulnerabilityType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:potentiallySuffersImpactType a owl:ObjectProperty ;
+    rdfs:label "potentially suffers impact type"@en ;
+    rdfs:comment "Associates an asset type with an impact type that assets of that type can potentially suffer."@en ;
+    rdfs:domain cliso:AssetType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:isRelatedToConcept .
+
+cliso:refersToGlobalWarmingLevel a owl:ObjectProperty ;
+    rdfs:label "refers to global warming level"@en ;
+    rdfs:comment "The object property that allows an entity to refer to a global warming level."@en ;
+    rdfs:domain dul:Entity ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:GlobalWarmingLevel ;
+    rdfs:subPropertyOf dul:isDescribedBy .
+
+cliso:refersToScenario a owl:ObjectProperty ;
+    rdfs:label "refers to scenario"@en ;
+    rdfs:comment "The object property that allows an entity (e.g., a projection production or a projection) to refer to the scenario whose assumptions frame it."@en ;
+    rdfs:domain dul:Entity ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:EmissionScenario ;
+    rdfs:subPropertyOf dul:isDescribedBy .
+
+cliso:sufferedImpact a owl:ObjectProperty ;
+    rdfs:label "suffered impact"@en ;
+    rdfs:comment "Associates an asset with an impact it suffered."@en ;
+    rdfs:domain cliso:Asset ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Impact ;
+    rdfs:subPropertyOf dul:hasSetting .
+
+cliso:suffersImpactType a owl:ObjectProperty ;
+    rdfs:label "suffers impact type"@en ;
+    rdfs:comment "Associates an asset with a type of impact it suffers."@en ;
+    rdfs:domain cliso:Asset ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ImpactType ;
+    rdfs:subPropertyOf dul:associatedWith .
+
+cliso:ClimatePhenomenon a owl:Class ;
+    rdfs:label "Climate Phenomenon"@en ;
+    rdfs:comment "A phenomenon of the climate system (e.g., a heat wave, a drought, a flood), considered as the situation including the entities involved in it, such as the affected area and period."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
+cliso:EnsembleProjectionProduction a owl:Class ;
+    rdfs:label "Ensemble Projection Production"@en ;
+    rdfs:comment "A process that generates a climate projection ensemble."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionProduction .
+
+cliso:EnsembleSimulation a owl:Class ;
+    rdfs:label "Ensemble Simulation"@en ;
+    rdfs:comment "A simulation that is composed of a set of simulations with a common set of constraints but with one or more dimensions assuming differing values (e.g., multiple models or parameter values)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:Simulation ;
+    owl:disjointWith cliso:SingleSimulation .
+
+cliso:GlobalWarmingLevel a owl:Class ;
+    rdfs:label "Global Warming Level"@en ;
+    rdfs:comment "A global warming threshold specified as global temperature increase in respect to pre-industrial levels. Like an emission scenario, it is a description that frames the projections and the productions referring to it (cliso:refersToGlobalWarmingLevel): they describe the climate when the global warming reaches that level."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Description .
+
+cliso:isDownscalingOf a owl:ObjectProperty ;
+    rdfs:label "is downscaling of"@en ;
+    rdfs:comment "The property that allows one to assert that a downscaling has as source the output of a climate projection production (e.g., a climate simulation)."@en ;
+    rdfs:domain cliso:Downscaling ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ProjectionProduction ;
+    rdfs:subPropertyOf dul:follows .
+
+cliso:usesModel a owl:ObjectProperty ;
+    rdfs:label "uses model"@en ;
+    rdfs:comment "The property that allows one to assert that an experiment uses a climate model to simulate the behavior and evolution of the Earth’s climate system over a specified period."@en ;
+    rdfs:domain cliso:ClimateSimulation ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ClimateModel ;
+    rdfs:subPropertyOf dul:hasParticipant .
+
+cliso:ProjectionTransformation a owl:Class ;
+    rdfs:label "Projection Transformation"@en ;
+    rdfs:comment "A process taking as input one or more climate projections and producing as output one or more climate projections."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty vds:hasInput ;
+            owl:someValuesFrom cliso:Projection ],
+        cliso:ProjectionProduction,
+        vds:DataTransformation .
+
+cliso:Rescaling a owl:Class ;
+    rdfs:label "Rescaling"@en ;
+    rdfs:comment "A projection transformation meant to change the resolution of some dependent variables, with a focus on maintaining the overall structure and relationships within the data."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ProjectionTransformation .
+
+cliso:Simulation a owl:Class ;
+    rdfs:label "Simulation"@en ;
+    rdfs:comment "A process that generates data by running a model, e.g. a climate model, under given conditions."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf vds:DataGeneratingProcess .
+
+cliso:AssetType a owl:Class ;
+    rdfs:label "Asset Type"@en ;
+    rdfs:comment "A type of asset (e.g., road infrastructure, crops), classifying assets that share the same potential vulnerabilities and impacts."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom cliso:Asset ;
+            owl:onProperty dul:classifies ],
+        dul:Concept .
+
+cliso:Downscaling a owl:Class ;
+    rdfs:label "Downscaling"@en ;
+    rdfs:comment "A process taking as input the output of a climate projection production (e.g., a climate simulation) and obtaining finer granularity, usually at the cost of reduced geographic coverage."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty cliso:isDownscalingOf ;
+            owl:someValuesFrom cliso:ProjectionProduction ],
+        cliso:Rescaling .
+
+cliso:EmissionScenario a owl:Class ;
+    rdfs:label "Emission Scenario"@en ;
+    rdfs:comment "A projected trajectory of future greenhouse gas emissions, atmospheric concentrations, and corresponding impacts on the climate system. These scenarios are used in climate modeling to explore how different levels of emissions might influence global temperatures, weather patterns, sea level rise, and other climate-related phenomena."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Description .
+
+cliso:HazardType a owl:Class ;
+    rdfs:label "Hazard Type"@en ;
+    rdfs:comment "A type of climate phenomenon that may potentially cause harm to people and assets, directly or indirectly (e.g., heat wave, river flood)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf cliso:ClimatePhenomenonType .
+
+cliso:Impact a owl:Class ;
+    rdfs:label "Impact"@en ;
+    rdfs:comment "An effect of a climate phenomenon on an asset (e.g., damage to infrastructure, loss of crop yield), considered as the situation including the phenomenon, the asset and the related entities."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
+cliso:VulnerabilityType a owl:Class ;
+    rdfs:label "Vulnerability Type"@en ;
+    rdfs:comment "A type of vulnerability, classifying vulnerabilities."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom cliso:Vulnerability ;
+            owl:onProperty dul:classifies ],
+        dul:Concept .
+
+cliso:ClimatePhenomenonType a owl:Class ;
+    rdfs:label "Climate Phenomenon Type"@en ;
+    rdfs:comment "A type of climate phenomenon (e.g., heat wave, drought), classifying climate phenomena."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom cliso:ClimatePhenomenon ;
+            owl:onProperty dul:classifies ],
+        dul:Concept .
+
+cliso:ClimateModel a owl:Class ;
+    rdfs:label "Climate Model"@en ;
+    rdfs:comment "A representation of the Earth’s climate system. A model is used to simulate and understand the climate, including its variability and changes over time, by using a set of equations based on physical, chemical, and biological principles."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Description .
+
+cliso:ClimateSimulation a owl:Class ;
+    rdfs:label "Climate Simulation"@en ;
+    rdfs:comment "A computational experiment that uses a climate model to simulate the behavior and evolution of the Earth’s climate system over a specified period. These simulations are designed to understand how various components of the climate system interact and respond to different forcing factors, such as changes in greenhouse gas concentrations, solar radiation, volcanic activity, and land use."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty cliso:usesModel ;
+            owl:someValuesFrom cliso:ClimateModel ],
+        cliso:ProjectionProduction,
+        cliso:Simulation .
+
+cliso:Vulnerability a owl:Class ;
+    rdfs:label "Vulnerability"@en ;
+    rdfs:comment "The susceptibility of an asset to damage or disruption from a specific hazard, considering factors like exposure, sensitivity, and adaptive capacity."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
+cliso:Asset a owl:Class ;
+    rdfs:label "Asset"@en ;
+    rdfs:comment "Something of value (e.g., people, infrastructure, ecosystems, economic activities) that may be affected by climate phenomena and suffer their impacts."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Object .
+
+cliso:Projection a owl:Class ;
+    rdfs:label "Projection"@en ;
+    rdfs:comment "A climate projection. It is a dataset with spatio-temporal independent variables and climate-relevant dependent variables. It is associated to some assumptions (e.g., a specific emission scenario)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf vds:Dataset .
+
+cliso:ProjectionProduction a owl:Class ;
+    rdfs:label "Projection Production"@en ;
+    rdfs:comment "A process that generates a climate projection. It may use climate models (a simulation) or purely statistical means."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty vds:hasOutput ;
+            owl:someValuesFrom cliso:Projection ],
+        vds:DataGeneratingProcess .
+
+cliso:ImpactType a owl:Class ;
+    rdfs:label "Impact Type"@en ;
+    rdfs:comment "A type of impact (e.g., structural damage, loss of crop yield), classifying impacts."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom cliso:Impact ;
+            owl:onProperty dul:classifies ],
+        dul:Concept .
+
+<https://w3id.org/cliso> a owl:Ontology ;
+    rdfs:label "CliSO: Climate Services Ontology"@en ;
+    dcterms:created "2024-06-14"^^xsd:date ;
+    dcterms:creator <https://orcid.org/0000-0002-5074-2112>,
+        <https://orcid.org/0000-0003-2928-9496> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-30"^^xsd:date ;
+    dcterms:replaces <https://w3id.org/hacid/onto/ccso> ;
+    dcterms:title "CliSO: Climate Services Ontology"@en ;
+    vann:preferredNamespacePrefix "cliso" ;
+    vann:preferredNamespaceUri "https://w3id.org/cliso/" ;
+    rdfs:comment """The Climate Services Ontology (CliSO) is a comprehensive framework designed to facilitate the representation and integration of diverse climate-related data and knowledge. This ontology encompasses key concepts related to climate models, simulations, datasets, variables, and scenarios, along with their associated characteristics. CliSO enables structured and standardized descriptions of these elements, promoting interoperability and data sharing among various stakeholders in climate science.
+
+Key features of the ontology include the relationships between simulations, climate projections, climate models, and scenarios, building on the VDS ontology (Variables and Dimensional Spaces) for the description of datasets, their variables, and their spatial and temporal coverage and resolution. These relationships are crucial for linking datasets with the variables they contain, the models used to generate climate projections, and the scenarios that guide simulation experiments.
+
+The ontology also categorizes different types of scenarios, such as Greenhouse Gas Concentration Pathways and Shared Socioeconomic Pathways, which are essential for modeling and predicting the impacts of various emission trajectories on the climate system. By providing a clear and systematic way to describe and relate these complex elements, CliSO aims to enhance the understanding, analysis, and dissemination of climate data, ultimately supporting more informed decision-making in climate research and policy.
+
+Overall, the Climate Services Ontology serves as a vital tool for organizing climate knowledge, facilitating data interoperability, and advancing the study and application of climate science.
+
+CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module, and it includes two annotation properties of the top-level (acronym, componentIdentifier). The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
+    owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
+        <https://w3id.org/vds> ;
+    owl:versionIRI <https://w3id.org/cliso/3.0/> ;
+    owl:versionInfo "3.0" ;
+    dcat:keyword "climate model simulations"@en,
+        "climate models"@en,
+        "climate services"@en,
+        "climate variables"@en ;
+    dcat:theme "Climate services"@en ;
+    prov:wasRevisionOf <https://w3id.org/hacid/onto/ccso/2.1/> .
+
