@@ -5,7 +5,6 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix vds: <https://w3id.org/vds/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -166,15 +165,6 @@ cliso:StatisticalDownscaling a owl:Class ;
     rdfs:subClassOf cliso:Downscaling,
         cliso:StatisticalProjectionTransformation .
 
-cliso:acronym a owl:AnnotationProperty ;
-    rdfs:label "acronym"@en,
-        "acronimo"@it ;
-    rdfs:comment "A value for the acronym that is used for referring to an entity."@en,
-        "Un valore per l'acronimo utilizzato per fare riferimento a un'entità."@it ;
-    rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subPropertyOf skos:altLabel ;
-    prov:wasDerivedFrom <https://w3id.org/hacid/onto/top-level/acronym> .
-
 cliso:assertsVulnerabilityToImpactType a owl:ObjectProperty ;
     rdfs:label "asserts vulnerability to impact type"@en ;
     rdfs:comment "Associates a vulnerability with an impact type that the vulnerability asserts."@en ;
@@ -191,12 +181,6 @@ cliso:causesPhenomenaOfType a owl:ObjectProperty ;
     rdfs:range cliso:ClimatePhenomenonType ;
     rdfs:subPropertyOf dul:isRelatedToConcept ;
     owl:inverseOf cliso:isCausedByPhenomenaOfType .
-
-cliso:componentIdentifier a owl:AnnotationProperty ;
-    rdfs:label "component identifier"@en ;
-    rdfs:comment "The literal value of an identifier, local to the parent entity in a dul:hasComponent hierarchy. It is well defined if and only if the subject entity has a single parent."@en ;
-    rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    prov:wasDerivedFrom <https://w3id.org/hacid/onto/top-level/componentIdentifier> .
 
 cliso:hasDownscaling a owl:ObjectProperty ;
     rdfs:label "has downscaling"@en ;
@@ -338,8 +322,6 @@ cliso:productId a owl:DatatypeProperty ;
     rdfs:domain cliso:Projection ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:range xsd:string .
-
-skos:altLabel a owl:AnnotationProperty .
 
 cliso:LocalClimateModel a owl:Class ;
     rdfs:label "Local Climate Model"@en ;
@@ -658,7 +640,7 @@ The ontology also categorizes different types of scenarios, such as Greenhouse G
 
 Overall, the Climate Services Ontology serves as a vital tool for organizing climate knowledge, facilitating data interoperability, and advancing the study and application of climate science.
 
-CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module, and it includes two annotation properties of the top-level (acronym, componentIdentifier). The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
+CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
     owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
         <https://w3id.org/vds> ;
     owl:versionIRI <https://w3id.org/cliso/3.0/> ;

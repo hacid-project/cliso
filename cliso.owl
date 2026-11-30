@@ -1,11 +1,10 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="https://w3id.org/hacid/onto/ccso/"
+<rdf:RDF xmlns="https://w3id.org/cliso/"
      xml:base="https://w3id.org/cliso"
      xmlns:prov="http://www.w3.org/ns/prov#"
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:dcat="http://www.w3.org/ns/dcat#"
@@ -34,7 +33,7 @@ The ontology also categorizes different types of scenarios, such as Greenhouse G
 
 Overall, the Climate Services Ontology serves as a vital tool for organizing climate knowledge, facilitating data interoperability, and advancing the study and application of climate science.
 
-CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module, and it includes two annotation properties of the top-level (acronym, componentIdentifier). The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso.</rdfs:comment>
+CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso.</rdfs:comment>
         <rdfs:label xml:lang="en">CliSO: Climate Services Ontology</rdfs:label>
         <dcat:keyword xml:lang="en">climate model simulations</dcat:keyword>
         <dcat:keyword xml:lang="en">climate models</dcat:keyword>
@@ -104,12 +103,6 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     
 
 
-    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
-    
-
-
     <!-- http://www.w3.org/ns/dcat#keyword -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/dcat#keyword"/>
@@ -131,31 +124,6 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     <!-- http://www.w3.org/ns/prov#wasRevisionOf -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#wasRevisionOf"/>
-    
-
-
-    <!-- https://w3id.org/cliso/acronym -->
-
-    <owl:AnnotationProperty rdf:about="https://w3id.org/cliso/acronym">
-        <rdfs:isDefinedBy rdf:resource="https://w3id.org/cliso"/>
-        <prov:wasDerivedFrom rdf:resource="https://w3id.org/hacid/onto/top-level/acronym"/>
-        <rdfs:comment xml:lang="en">A value for the acronym that is used for referring to an entity.</rdfs:comment>
-        <rdfs:comment xml:lang="it">Un valore per l&apos;acronimo utilizzato per fare riferimento a un&apos;entità.</rdfs:comment>
-        <rdfs:label xml:lang="it">acronimo</rdfs:label>
-        <rdfs:label xml:lang="en">acronym</rdfs:label>
-        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2004/02/skos/core#altLabel"/>
-    </owl:AnnotationProperty>
-    
-
-
-    <!-- https://w3id.org/cliso/componentIdentifier -->
-
-    <owl:AnnotationProperty rdf:about="https://w3id.org/cliso/componentIdentifier">
-        <rdfs:isDefinedBy rdf:resource="https://w3id.org/cliso"/>
-        <prov:wasDerivedFrom rdf:resource="https://w3id.org/hacid/onto/top-level/componentIdentifier"/>
-        <rdfs:comment xml:lang="en">The literal value of an identifier, local to the parent entity in a dul:hasComponent hierarchy. It is well defined if and only if the subject entity has a single parent.</rdfs:comment>
-        <rdfs:label xml:lang="en">component identifier</rdfs:label>
-    </owl:AnnotationProperty>
     
 
 
