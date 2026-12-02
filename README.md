@@ -15,8 +15,8 @@ is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/cl
 | Licence | [CC BY 4.0](LICENSE) |
 | Citation | [`CITATION.cff`](CITATION.cff); all versions: [10.5281/zenodo.24715700](https://doi.org/10.5281/zenodo.24715700) |
 
-> **Status (2026-12-02): released, IRIs pending.** Version 3.0.1 is released and archived on
-> Zenodo, and 3.0.2 is prepared (see [Changes in 3.0.2](#changes-in-302)); the IRIs above resolve once the w3id.org pull request for `/cliso/` is merged. Until then the ontology is
+> **Status (2026-12-02): released, IRIs pending.** Version 3.0.2 is released and archived on
+> Zenodo ([10.5281/zenodo.24750538](https://doi.org/10.5281/zenodo.24750538); see [Changes in 3.0.2](#changes-in-302)); the IRIs above resolve once the w3id.org pull request for `/cliso/` is merged. Until then the ontology is
 > published as CCSO, `https://w3id.org/hacid/onto/ccso`, from
 > [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph).
 
