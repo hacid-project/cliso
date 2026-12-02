@@ -627,7 +627,7 @@ cliso:ImpactType a owl:Class ;
     dcterms:creator <https://orcid.org/0000-0002-5074-2112>,
         <https://orcid.org/0000-0003-2928-9496> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-30"^^xsd:date ;
+    dcterms:modified "2026-12-02"^^xsd:date ;
     dcterms:replaces <https://w3id.org/hacid/onto/ccso> ;
     dcterms:title "CliSO: Climate Services Ontology"@en ;
     vann:preferredNamespacePrefix "cliso" ;
@@ -643,8 +643,9 @@ Overall, the Climate Services Ontology serves as a vital tool for organizing cli
 CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
     owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
         <https://w3id.org/vds> ;
-    owl:versionIRI <https://w3id.org/cliso/3.0/> ;
-    owl:versionInfo "3.0" ;
+    owl:priorVersion <https://w3id.org/cliso/3.0/> ;
+    owl:versionIRI <https://w3id.org/cliso/3.0.1/> ;
+    owl:versionInfo "3.0.1" ;
     dcat:keyword "climate model simulations"@en,
         "climate models"@en,
         "climate services"@en,

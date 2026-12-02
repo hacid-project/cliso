@@ -25,15 +25,12 @@ authors:
       Institute of Cognitive Sciences and Technologies, National Research
       Council of Italy (CNR-ISTC)
     orcid: https://orcid.org/0000-0003-2928-9496
-version: "3.0"
+version: "3.0.1"
 doi: 10.5281/zenodo.24715700
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24715700
     description: Concept DOI (all the versions)
-  - type: doi
-    value: 10.5281/zenodo.24715701
-    description: Version 3.0
   - type: url
     value: https://w3id.org/cliso
     description: Ontology IRI
@@ -50,4 +47,4 @@ keywords:
   - emission scenarios
   - climate hazards
   - DOLCE+DnS Ultralite
-date-released: '2026-12-01'
+date-released: '2026-12-02'

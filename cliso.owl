@@ -11,19 +11,20 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/cliso">
-        <owl:versionIRI rdf:resource="https://w3id.org/cliso/3.0/"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/cliso/3.0.1/"/>
+        <owl:priorVersion rdf:resource="https://w3id.org/cliso/3.0/"/>
         <owl:imports rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl"/>
         <owl:imports rdf:resource="https://w3id.org/vds"/>
         <terms:replaces rdf:resource="https://w3id.org/hacid/onto/ccso"/>
         <prov:wasRevisionOf rdf:resource="https://w3id.org/hacid/onto/ccso/2.1/"/>
         <vann:preferredNamespacePrefix>cliso</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/cliso/</vann:preferredNamespaceUri>
-        <owl:versionInfo>3.0</owl:versionInfo>
+        <owl:versionInfo>3.0.1</owl:versionInfo>
         <terms:creator rdf:resource="https://orcid.org/0000-0002-5074-2112"/>
         <terms:creator rdf:resource="https://orcid.org/0000-0003-2928-9496"/>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-14</terms:created>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-30</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-02</terms:modified>
         <terms:title xml:lang="en">CliSO: Climate Services Ontology</terms:title>
         <rdfs:comment xml:lang="en">The Climate Services Ontology (CliSO) is a comprehensive framework designed to facilitate the representation and integration of diverse climate-related data and knowledge. This ontology encompasses key concepts related to climate models, simulations, datasets, variables, and scenarios, along with their associated characteristics. CliSO enables structured and standardized descriptions of these elements, promoting interoperability and data sharing among various stakeholders in climate science.
 

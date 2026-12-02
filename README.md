@@ -9,13 +9,13 @@ is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/cl
 |:--|:--|
 | Ontology IRI | `https://w3id.org/cliso` |
 | Namespace and prefix | `https://w3id.org/cliso/`, `cliso:` |
-| Version | 3.0 (`https://w3id.org/cliso/3.0/`) |
+| Version | 3.0.1 (`https://w3id.org/cliso/3.0.1/`) |
 | Imports | [DOLCE+DnS Ultralite](http://www.ontologydesignpatterns.org/ont/dul/DUL.owl) (DUL) 3.34, [VDS](https://w3id.org/vds) 2.0 |
 | Creators | Miguel Ceriani ([0000-0002-5074-2112](https://orcid.org/0000-0002-5074-2112)), Andrea Giovanni Nuzzolese ([0000-0003-2928-9496](https://orcid.org/0000-0003-2928-9496)) |
 | Licence | [CC BY 4.0](LICENSE) |
 | Citation | [`CITATION.cff`](CITATION.cff); all versions: [10.5281/zenodo.24715700](https://doi.org/10.5281/zenodo.24715700) |
 
-> **Status (2026-12-02): released, IRIs pending.** Version 3.0 is released and archived on
+> **Status (2026-12-02): released, IRIs pending.** Version 3.0.1 is released and archived on
 > Zenodo; the IRIs above resolve once the w3id.org pull request for `/cliso/` is merged. Until then the ontology is
 > published as CCSO, `https://w3id.org/hacid/onto/ccso`, from
 > [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph).
