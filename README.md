@@ -13,6 +13,7 @@ is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/cl
 | Imports | [DOLCE+DnS Ultralite](http://www.ontologydesignpatterns.org/ont/dul/DUL.owl) (DUL) 3.34, [VDS](https://w3id.org/vds) 2.0 |
 | Creators | Miguel Ceriani ([0000-0002-5074-2112](https://orcid.org/0000-0002-5074-2112)), Andrea Giovanni Nuzzolese ([0000-0003-2928-9496](https://orcid.org/0000-0003-2928-9496)) |
 | Licence | [CC BY 4.0](LICENSE) |
+| Citation | [`CITATION.cff`](CITATION.cff); all versions: [10.5281/zenodo.24715700](https://doi.org/10.5281/zenodo.24715700) |
 
 > **Status (2026-11-30): prepared, not yet published.** The IRIs above resolve only once the w3id.org pull request
 > for `/cliso/` is merged and this repository is public. Until then the ontology is published as CCSO,

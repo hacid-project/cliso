@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: >-
+  If you use this ontology, please cite it with these metadata. The version
+  DOIs of the releases are on Zenodo, under the concept DOI given here.
+type: software
+title: "CliSO: Climate Services Ontology"
+abstract: >-
+  An OWL ontology of climate models, simulations and projections, emission
+  scenarios and global warming levels, model intercomparison experiments,
+  climate phenomena and hazards, and the assessment of impacts and risks,
+  based on DOLCE+DnS Ultralite (DUL) and VDS (Variables and Dimensional
+  Spaces). It is the main ontology of the Climate Change Knowledge Graph.
+  CliSO was the Core Climate Services Ontology (CCSO) of the HACID project
+  (https://w3id.org/hacid/onto/ccso).
+authors:
+  - given-names: Miguel
+    family-names: Ceriani
+    affiliation: >-
+      Institute of Cognitive Sciences and Technologies, National Research
+      Council of Italy (CNR-ISTC)
+    orcid: https://orcid.org/0000-0002-5074-2112
+  - given-names: Andrea Giovanni
+    family-names: Nuzzolese
+    affiliation: >-
+      Institute of Cognitive Sciences and Technologies, National Research
+      Council of Italy (CNR-ISTC)
+    orcid: https://orcid.org/0000-0003-2928-9496
+version: "3.0"
+doi: 10.5281/zenodo.24715700
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24715700
+    description: Concept DOI (all the versions)
+  - type: doi
+    value: 10.5281/zenodo.24715701
+    description: Version 3.0
+  - type: url
+    value: https://w3id.org/cliso
+    description: Ontology IRI
+license: CC-BY-4.0
+repository-code: https://github.com/hacid-project/cliso
+url: https://w3id.org/cliso
+keywords:
+  - ontology
+  - OWL
+  - climate services
+  - climate models
+  - climate projections
+  - climate model simulations
+  - emission scenarios
+  - climate hazards
+  - DOLCE+DnS Ultralite
+date-released: '2026-12-01'
