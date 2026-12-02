@@ -9,14 +9,14 @@ is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/cl
 |:--|:--|
 | Ontology IRI | `https://w3id.org/cliso` |
 | Namespace and prefix | `https://w3id.org/cliso/`, `cliso:` |
-| Version | 3.0.1 (`https://w3id.org/cliso/3.0.1/`) |
+| Version | 3.0.2 (`https://w3id.org/cliso/3.0.2/`) |
 | Imports | [DOLCE+DnS Ultralite](http://www.ontologydesignpatterns.org/ont/dul/DUL.owl) (DUL) 3.34, [VDS](https://w3id.org/vds) 2.0 |
 | Creators | Miguel Ceriani ([0000-0002-5074-2112](https://orcid.org/0000-0002-5074-2112)), Andrea Giovanni Nuzzolese ([0000-0003-2928-9496](https://orcid.org/0000-0003-2928-9496)) |
 | Licence | [CC BY 4.0](LICENSE) |
 | Citation | [`CITATION.cff`](CITATION.cff); all versions: [10.5281/zenodo.24715700](https://doi.org/10.5281/zenodo.24715700) |
 
 > **Status (2026-12-02): released, IRIs pending.** Version 3.0.1 is released and archived on
-> Zenodo; the IRIs above resolve once the w3id.org pull request for `/cliso/` is merged. Until then the ontology is
+> Zenodo, and 3.0.2 is prepared (see [Changes in 3.0.2](#changes-in-302)); the IRIs above resolve once the w3id.org pull request for `/cliso/` is merged. Until then the ontology is
 > published as CCSO, `https://w3id.org/hacid/onto/ccso`, from
 > [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph).
 
@@ -43,6 +43,18 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
 CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and replaced by it.
+
+## Changes in 3.0.2
+
+A patch version, after a check with [OOPS!](https://oops.linkeddata.es/) (2026-12-02), which found no critical pitfall.
+
+- **Inverses of the two object properties that had none**, as all the others have: `cliso:isImpactOf`
+  (⊑ `dul:isSettingFor`), inverse of `cliso:hasImpact`, and `cliso:isImpactTypeAssertedBy` (⊑ `dul:associatedWith`),
+  inverse of `cliso:assertsVulnerabilityToImpactType`, with the domain and range of their inverses swapped.
+
+Left as they are, after review: the equivalences that OOPS! suggests between `cliso:Projection` and `dul:Project`, and
+between `cliso:Aggregation` and `dul:Collection` (false positives, due to similar names), and the suggestion of making
+`cliso:causesPhenomenaOfType` transitive.
 
 ## Files
 

@@ -171,7 +171,8 @@ cliso:assertsVulnerabilityToImpactType a owl:ObjectProperty ;
     rdfs:domain cliso:Vulnerability ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:range cliso:ImpactType ;
-    rdfs:subPropertyOf dul:associatedWith .
+    rdfs:subPropertyOf dul:associatedWith ;
+    owl:inverseOf cliso:isImpactTypeAssertedBy .
 
 cliso:causesPhenomenaOfType a owl:ObjectProperty ;
     rdfs:label "causes phenomena of type"@en ;
@@ -197,7 +198,8 @@ cliso:hasImpact a owl:ObjectProperty ;
     rdfs:domain cliso:ClimatePhenomenon ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:range cliso:Impact ;
-    rdfs:subPropertyOf dul:hasSetting .
+    rdfs:subPropertyOf dul:hasSetting ;
+    owl:inverseOf cliso:isImpactOf .
 
 cliso:hasIndicator a owl:ObjectProperty ;
     rdfs:label "has indicator"@en ;
@@ -356,6 +358,22 @@ cliso:isCausedByPhenomenaOfType a owl:ObjectProperty ;
     rdfs:range cliso:ClimatePhenomenonType ;
     rdfs:subPropertyOf dul:isRelatedToConcept .
 
+cliso:isImpactOf a owl:ObjectProperty ;
+    rdfs:label "is impact of"@en ;
+    rdfs:comment "Associates an impact on some asset with the climate phenomenon that has it. Inverse of cliso:hasImpact."@en ;
+    rdfs:domain cliso:Impact ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:ClimatePhenomenon ;
+    rdfs:subPropertyOf dul:isSettingFor .
+
+cliso:isImpactTypeAssertedBy a owl:ObjectProperty ;
+    rdfs:label "is impact type asserted by"@en ;
+    rdfs:comment "Associates an impact type with a vulnerability that asserts it. Inverse of cliso:assertsVulnerabilityToImpactType."@en ;
+    rdfs:domain cliso:ImpactType ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:range cliso:Vulnerability ;
+    rdfs:subPropertyOf dul:associatedWith .
+
 cliso:isIndicatorOf a owl:ObjectProperty ;
     rdfs:label "is indicator of"@en ;
     rdfs:comment "Indicates that a variable is a relevant indicator for a hazard type."@en ;
@@ -452,12 +470,6 @@ cliso:suffersImpactType a owl:ObjectProperty ;
     rdfs:range cliso:ImpactType ;
     rdfs:subPropertyOf dul:associatedWith .
 
-cliso:ClimatePhenomenon a owl:Class ;
-    rdfs:label "Climate Phenomenon"@en ;
-    rdfs:comment "A phenomenon of the climate system (e.g., a heat wave, a drought, a flood), considered as the situation including the entities involved in it, such as the affected area and period."@en ;
-    rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf dul:Situation .
-
 cliso:EnsembleProjectionProduction a owl:Class ;
     rdfs:label "Ensemble Projection Production"@en ;
     rdfs:comment "A process that generates a climate projection ensemble."@en ;
@@ -492,6 +504,12 @@ cliso:usesModel a owl:ObjectProperty ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:range cliso:ClimateModel ;
     rdfs:subPropertyOf dul:hasParticipant .
+
+cliso:ClimatePhenomenon a owl:Class ;
+    rdfs:label "Climate Phenomenon"@en ;
+    rdfs:comment "A phenomenon of the climate system (e.g., a heat wave, a drought, a flood), considered as the situation including the entities involved in it, such as the affected area and period."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
 
 cliso:ProjectionTransformation a owl:Class ;
     rdfs:label "Projection Transformation"@en ;
@@ -545,12 +563,6 @@ cliso:HazardType a owl:Class ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:subClassOf cliso:ClimatePhenomenonType .
 
-cliso:Impact a owl:Class ;
-    rdfs:label "Impact"@en ;
-    rdfs:comment "An effect of a climate phenomenon on an asset (e.g., damage to infrastructure, loss of crop yield), considered as the situation including the phenomenon, the asset and the related entities."@en ;
-    rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf dul:Situation .
-
 cliso:VulnerabilityType a owl:Class ;
     rdfs:label "Vulnerability Type"@en ;
     rdfs:comment "A type of vulnerability, classifying vulnerabilities."@en ;
@@ -569,6 +581,12 @@ cliso:ClimatePhenomenonType a owl:Class ;
             owl:onProperty dul:classifies ],
         dul:Concept .
 
+cliso:Impact a owl:Class ;
+    rdfs:label "Impact"@en ;
+    rdfs:comment "An effect of a climate phenomenon on an asset (e.g., damage to infrastructure, loss of crop yield), considered as the situation including the phenomenon, the asset and the related entities."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
+
 cliso:ClimateModel a owl:Class ;
     rdfs:label "Climate Model"@en ;
     rdfs:comment "A representation of the Earth’s climate system. A model is used to simulate and understand the climate, including its variability and changes over time, by using a set of equations based on physical, chemical, and biological principles."@en ;
@@ -585,17 +603,17 @@ cliso:ClimateSimulation a owl:Class ;
         cliso:ProjectionProduction,
         cliso:Simulation .
 
-cliso:Vulnerability a owl:Class ;
-    rdfs:label "Vulnerability"@en ;
-    rdfs:comment "The susceptibility of an asset to damage or disruption from a specific hazard, considering factors like exposure, sensitivity, and adaptive capacity."@en ;
-    rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf dul:Situation .
-
 cliso:Asset a owl:Class ;
     rdfs:label "Asset"@en ;
     rdfs:comment "Something of value (e.g., people, infrastructure, ecosystems, economic activities) that may be affected by climate phenomena and suffer their impacts."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
     rdfs:subClassOf dul:Object .
+
+cliso:Vulnerability a owl:Class ;
+    rdfs:label "Vulnerability"@en ;
+    rdfs:comment "The susceptibility of an asset to damage or disruption from a specific hazard, considering factors like exposure, sensitivity, and adaptive capacity."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cliso> ;
+    rdfs:subClassOf dul:Situation .
 
 cliso:Projection a owl:Class ;
     rdfs:label "Projection"@en ;
@@ -643,9 +661,9 @@ Overall, the Climate Services Ontology serves as a vital tool for organizing cli
 CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
     owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
         <https://w3id.org/vds> ;
-    owl:priorVersion <https://w3id.org/cliso/3.0/> ;
-    owl:versionIRI <https://w3id.org/cliso/3.0.1/> ;
-    owl:versionInfo "3.0.1" ;
+    owl:priorVersion <https://w3id.org/cliso/3.0.1/> ;
+    owl:versionIRI <https://w3id.org/cliso/3.0.2/> ;
+    owl:versionInfo "3.0.2" ;
     dcat:keyword "climate model simulations"@en,
         "climate models"@en,
         "climate services"@en,
