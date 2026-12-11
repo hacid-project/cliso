@@ -79,7 +79,8 @@ removed, so the data described with 3.0.2 remain valid.
 
 Checks (2026-12-11): DUL, VDS 2.2.0 and CliSO 3.1.0 are consistent and coherent for HermiT, also with the
 [examples](examples/) (a risk assessment and observational datasets), on which the SPARQL queries of the new
-competency questions (CQ24–CQ35) all return the expected results.
+competency questions (CQ24–CQ35) all return the expected results. OOPS! (2026-12-11, [`doc/quality/`](doc/quality/)): on the
+terms of CliSO, the same result as for 3.0.2; the new terms raise no pitfall.
 
 Release steps (not done yet): `CITATION.cff` (version and date), the `v3.1.0` tag and GitHub release, and the Zenodo
 version DOI. No w3id change is needed: `https://w3id.org/cliso/3.1.0/` already redirects to the files at tag `v3.1.0`.
