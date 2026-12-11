@@ -7,7 +7,8 @@ title: "CliSO: Climate Services Ontology"
 abstract: >-
   An OWL ontology of climate models, simulations and projections, emission
   scenarios and global warming levels, model intercomparison experiments,
-  climate phenomena and hazards, and the assessment of impacts and risks,
+  observational datasets, climate phenomena and hazards, and the assessment of
+  impacts and risks,
   based on DOLCE+DnS Ultralite (DUL) and VDS (Variables and Dimensional
   Spaces). It is the main ontology of the Climate Change Knowledge Graph.
   CliSO was the Core Climate Services Ontology (CCSO) of the HACID project
@@ -46,5 +47,7 @@ keywords:
   - climate model simulations
   - emission scenarios
   - climate hazards
+  - climate risk
+  - climate observations
   - DOLCE+DnS Ultralite
 date-released: '2026-12-02'

@@ -1,7 +1,8 @@
 # CliSO: Climate Services Ontology
 
 An OWL ontology of climate models, simulations and projections, emission scenarios and global warming levels,
-model intercomparison experiments, climate phenomena and hazards, and the assessment of impacts and risks. It builds
+model intercomparison experiments, observational datasets, climate phenomena and hazards, and the assessment of
+impacts and risks. It builds
 on [VDS](https://github.com/hacid-project/vds) for datasets, variables and their spatial and temporal coverage, and it
 is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/climate-change-kg) (CCKG).
 
@@ -9,7 +10,7 @@ is the main ontology of the [Climate Change Knowledge Graph](https://w3id.org/cl
 |:--|:--|
 | Ontology IRI | `https://w3id.org/cliso` |
 | Namespace and prefix | `https://w3id.org/cliso/`, `cliso:` |
-| Version | 3.0.2 (`https://w3id.org/cliso/3.0.2/`) |
+| Version | 3.1.0 (`https://w3id.org/cliso/3.1.0/`), in preparation; latest release 3.0.2 |
 | Imports | [DOLCE+DnS Ultralite](http://www.ontologydesignpatterns.org/ont/dul/DUL.owl) (DUL) 3.34, [VDS](https://w3id.org/vds) 2.0 |
 | Creators | Miguel Ceriani ([0000-0002-5074-2112](https://orcid.org/0000-0002-5074-2112)), Andrea Giovanni Nuzzolese ([0000-0003-2928-9496](https://orcid.org/0000-0003-2928-9496)) |
 | Licence | [CC BY 4.0](LICENSE) |
@@ -45,6 +46,39 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
 CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and replaced by it.
+
+## Changes in 3.1.0
+
+A minor version: new terms only. The comments of three existing classes are revised; no axiom of 3.0.2 is changed or
+removed, so the data described with 3.0.2 remain valid.
+
+- **Risk, requests and assessments.** `cliso:Risk` (⊑ `dul:Situation`), after the risk framework of the IPCC Sixth
+  Assessment Report: the potential for adverse consequences of a type of hazard on an asset, given its exposure and
+  vulnerability. A risk is a potential impact: unlike `cliso:Impact`, it involves a type of hazard rather than a
+  specific phenomenon, and a time horizon rather than the time of an event. Exposure is left implicit (the asset and
+  its area). New properties, all ⊑ `dul:isSettingFor`, each with its inverse (⊑ `dul:hasSetting`):
+  - for risks, requests and assessments: `concernsAsset`, `concernsHazardType`, `concernsImpactType`, `concernsArea`
+    and `hasTimeHorizon` (with the existing `refersToScenario` and `refersToGlobalWarmingLevel`);
+  - for risks: `dependsOnVulnerability` and `hasRiskLevel`;
+  - for requests: `hasRiskTolerance`;
+  - for assessments: `answersRequest`, `assessesRisk` and `usesDataset`.
+
+  Area, time horizon, risk level and tolerance are regions (`dul:Region`, that is `vds:Region`) of dimensional spaces
+  of VDS. `cliso:Request` and `cliso:Assessment`, which had no property, get new comments, and the comment of
+  `cliso:Impact` now says that impacts are realised.
+- **Observations.** `cliso:ObservationalDataset` (⊑ `vds:Dataset`), produced by a `cliso:ObservationalDataProduction`
+  (⊑ `vds:DataGeneratingProcess`): `cliso:InSituObservation`, `cliso:RemoteSensing`,
+  `cliso:GriddedObservationalAnalysis` (also ⊑ `vds:DataTransformation`) and `cliso:Reanalysis` (also ⊑
+  `cliso:Simulation`, but not a climate simulation). `cliso:BiasCorrection` (⊑ `cliso:StatisticalProjectionTransformation`)
+  with `cliso:hasReferenceDataset` (⊑ `vds:hasInput`). `cliso:recordsPhenomenon` (dataset → phenomenon) and
+  `cliso:quantifiesPhenomenon` (variable → phenomenon), ⊑ `dul:associatedWith`, with their inverses. Sensors and
+  platforms are left to SOSA/SSN.
+
+Checks (2026-12-11): DUL, VDS 2.2.0 and CliSO 3.1.0 are consistent and coherent for HermiT, also with an example of a
+risk assessment (an asset with its vulnerabilities, a past impact, two risks, a request and an assessment).
+
+Release steps (not done yet): `CITATION.cff` (version and date), the `v3.1.0` tag and GitHub release, and the Zenodo
+version DOI. No w3id change is needed: `https://w3id.org/cliso/3.1.0/` already redirects to the files at tag `v3.1.0`.
 
 ## Changes in 3.0.2
 
