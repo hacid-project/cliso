@@ -1,0 +1,120 @@
+# CliSO 3.1 example: the risk of heat for the older residents of a local authority (stories S1 and S3 of
+# the CliSO paper). Types (vocabularies), a case (asset, vulnerabilities, a past impact) and two risks
+# with the request and the assessment. The hazard type, the index TR and the MIP variables are those of the
+# Climate Change Knowledge Graph (CCKG); the other vocabulary entries are illustrative.
+@prefix cliso:   <https://w3id.org/cliso/> .
+@prefix vds:     <https://w3id.org/vds/> .
+@prefix dul:     <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix hazard:  <https://w3id.org/climate-change-kg/data/hazard-types/> .
+@prefix climdex: <https://w3id.org/climate-change-kg/data/climdex/indices/> .
+@prefix mip:     <https://w3id.org/climate-change-kg/data/variables/mip/> .
+@prefix rcp:     <https://w3id.org/climate-change-kg/data/scenarios/RCP/> .
+@prefix gwl:     <https://w3id.org/climate-change-kg/data/GWLs/> .
+@prefix ex:      <https://example.org/cliso-examples/> .
+
+########## General knowledge: types ##########
+
+hazard:Heatwave a cliso:HazardType ;                       # from the CCKG
+    rdfs:label "Heatwave"@en ;
+    cliso:hasIndicator climdex:TR ;
+    cliso:hasPotentialImpactType ex:HeatRelatedIllnessAndDeath ;
+    cliso:causesPhenomenaOfType ex:Drought .
+climdex:TR a vds:DependentVariable ; rdfs:label "TR (tropical nights)"@en ;   # from the CCKG
+    vds:derivedFromVariable mip:tasmin .
+mip:tasmin a vds:Variable ; rdfs:label "daily minimum near-surface air temperature"@en .
+mip:tasmax a vds:Variable ; rdfs:label "daily maximum near-surface air temperature"@en .
+
+ex:PrecipitationDeficit a cliso:ClimatePhenomenonType ; rdfs:label "precipitation deficit"@en ;
+    cliso:causesPhenomenaOfType ex:Drought .
+ex:Drought a cliso:HazardType ; rdfs:label "drought"@en .
+
+ex:HeatRelatedIllnessAndDeath a cliso:ImpactType ; rdfs:label "heat-related illness and death"@en .
+
+ex:OlderPeople a cliso:AssetType ; rdfs:label "older people (75+)"@en ;
+    cliso:potentiallySuffersImpactType ex:HeatRelatedIllnessAndDeath ;
+    cliso:hasPotentialVulnerabilityType ex:HeatSensitivity , ex:OverheatingHousing .
+ex:HeatSensitivity a cliso:VulnerabilityType ; rdfs:label "physiological sensitivity to heat"@en ;
+    cliso:potentiallyAssertsVulnerabilityToImpactType ex:HeatRelatedIllnessAndDeath .
+ex:OverheatingHousing a cliso:VulnerabilityType ; rdfs:label "living in housing prone to overheating"@en ;
+    cliso:potentiallyAssertsVulnerabilityToImpactType ex:HeatRelatedIllnessAndDeath .
+
+########## The case: asset and vulnerabilities ##########
+
+ex:area a vds:Region ; rdfs:label "area of the local authority"@en .
+ex:england a vds:Region ; rdfs:label "England"@en .
+
+ex:olderResidents a cliso:Asset ; rdfs:label "residents aged 75 and over of the local authority"@en ;
+    dul:isClassifiedBy ex:OlderPeople ;
+    cliso:hasVulnerability ex:vulnSensitivity , ex:vulnHousing .
+ex:vulnSensitivity a cliso:Vulnerability ; rdfs:label "heat sensitivity of the older residents"@en ;
+    dul:isClassifiedBy ex:HeatSensitivity ;
+    cliso:assertsVulnerabilityToImpactType ex:HeatRelatedIllnessAndDeath .
+ex:vulnHousing a cliso:Vulnerability ; rdfs:label "older residents living in top-floor flats"@en ;
+    dul:isClassifiedBy ex:OverheatingHousing ;
+    cliso:assertsVulnerabilityToImpactType ex:HeatRelatedIllnessAndDeath .
+
+########## The past: a phenomenon and its (realised) impact ##########
+
+ex:heatwaveJuly2022 a cliso:ClimatePhenomenon ; rdfs:label "July 2022 heatwave in England"@en ;
+    dul:isClassifiedBy hazard:Heatwave ;
+    vds:hasApproximateRegion ex:england , ex:period2022Jul17to19 ;
+    cliso:hasImpact ex:impact2022 .
+ex:period2022Jul17to19 a vds:TemporalRegion ;
+    vds:hasStartDateTime "2022-07-17T00:00:00Z"^^xsd:dateTime ; vds:hasEndDateTime "2022-07-20T00:00:00Z"^^xsd:dateTime .
+ex:impact2022 a cliso:Impact ; rdfs:label "heat-related illness among the older residents, July 2022"@en ;
+    dul:isClassifiedBy ex:HeatRelatedIllnessAndDeath ;
+    cliso:isSufferedImpactOf ex:olderResidents .
+
+########## The future: risks, request and assessment ##########
+
+ex:the2060s a vds:TemporalRegion ; rdfs:label "2060-2069"@en ;
+    vds:hasStartDateTime "2060-01-01T00:00:00Z"^^xsd:dateTime ; vds:hasEndDateTime "2070-01-01T00:00:00Z"^^xsd:dateTime .
+ex:levelHigh a vds:Region ; rdfs:label "high"@en .
+ex:levelMedium a vds:Region ; rdfs:label "medium"@en .
+
+ex:request a cliso:Request ; rdfs:label "request of the local authority on heat and older residents"@en ;
+    cliso:concernsAsset ex:olderResidents ;
+    cliso:concernsHazardType hazard:Heatwave ;
+    cliso:concernsImpactType ex:HeatRelatedIllnessAndDeath ;
+    cliso:concernsArea ex:area ;
+    cliso:hasTimeHorizon ex:the2060s ;
+    cliso:refersToScenario rcp:RCP8.5 ;
+    cliso:refersToGlobalWarmingLevel gwl:GWL2 ;
+    cliso:hasRiskTolerance ex:levelMedium .
+
+ex:risk2060sRCP85 a cliso:Risk ; rdfs:label "risk of heat-related illness, 2060s, RCP8.5"@en ;
+    cliso:concernsAsset ex:olderResidents ;
+    cliso:concernsHazardType hazard:Heatwave ;
+    cliso:concernsImpactType ex:HeatRelatedIllnessAndDeath ;
+    cliso:concernsArea ex:area ;
+    cliso:hasTimeHorizon ex:the2060s ;
+    cliso:refersToScenario rcp:RCP8.5 ;
+    cliso:dependsOnVulnerability ex:vulnSensitivity , ex:vulnHousing ;
+    cliso:hasRiskLevel ex:levelHigh .
+
+ex:riskGWL2 a cliso:Risk ; rdfs:label "risk of heat-related illness, global warming of 2 °C"@en ;
+    cliso:concernsAsset ex:olderResidents ;
+    cliso:concernsHazardType hazard:Heatwave ;
+    cliso:concernsImpactType ex:HeatRelatedIllnessAndDeath ;
+    cliso:concernsArea ex:area ;
+    cliso:refersToGlobalWarmingLevel gwl:GWL2 ;
+    cliso:dependsOnVulnerability ex:vulnSensitivity , ex:vulnHousing ;
+    cliso:hasRiskLevel ex:levelMedium .
+
+ex:assessment a cliso:Assessment ; rdfs:label "assessment for the local authority"@en ;
+    cliso:answersRequest ex:request ;
+    cliso:assessesRisk ex:risk2060sRCP85 , ex:riskGWL2 ;
+    cliso:usesDataset ex:ukcp18LocalTasmin , ex:ukcp18ProbGWL2 .
+
+########## Datasets (simplified; in the CCKG they have IRIs and full lineage) ##########
+
+ex:rcp85LocalRun a cliso:ProjectionProduction ; cliso:refersToScenario rcp:RCP8.5 ;
+    vds:hasOutput ex:ukcp18LocalTasmin .
+ex:ukcp18LocalTasmin a cliso:Projection ; rdfs:label "UKCP18 local projections (2.2 km), daily tasmin, RCP8.5"@en ;
+    vds:isSpecializationOfVariable mip:tasmin ;
+    vds:hasApproximateRegion ex:england .
+ex:ukcp18ProbGWL2 a cliso:Projection ; rdfs:label "UKCP18 probabilistic projections, tasmax anomaly at 2 °C"@en ;
+    cliso:refersToGlobalWarmingLevel gwl:GWL2 ;
+    vds:isSpecializationOfVariable ex:tasmaxAnom1981to2000 .

@@ -1,0 +1,19 @@
+# CQ32. Which phenomena of a given hazard type are recorded in an area and period, with which impacts, on
+# which assets, and in which datasets? (Here: heatwaves in England in 2022.)
+PREFIX cliso: <https://w3id.org/cliso/>
+PREFIX vds: <https://w3id.org/vds/>
+PREFIX dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hazard: <https://w3id.org/climate-change-kg/data/hazard-types/>
+PREFIX mip: <https://w3id.org/climate-change-kg/data/variables/mip/>
+PREFIX ex: <https://example.org/cliso-examples/>
+
+SELECT ?phenomenon ?impact ?asset ?dataset WHERE {
+  ?phenomenon a cliso:ClimatePhenomenon ; dul:isClassifiedBy hazard:Heatwave ;
+    vds:hasApproximateRegion ex:england , ?period .
+  ?period vds:hasStartDateTime ?start ; vds:hasEndDateTime ?end .
+  FILTER (?start < "2023-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>
+       && ?end > "2022-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>)
+  OPTIONAL { ?phenomenon cliso:hasImpact ?impact . OPTIONAL { ?impact cliso:isSufferedImpactOf ?asset . } }
+  OPTIONAL { ?dataset cliso:recordsPhenomenon ?phenomenon . }
+}

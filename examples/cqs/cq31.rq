@@ -1,0 +1,16 @@
+# CQ31. Which risks does an assessment assess, at which level, for which request, using which datasets?
+# Also: whether the level exceeds the tolerance stated in the request is left to the scale (not modelled here).
+PREFIX cliso: <https://w3id.org/cliso/>
+PREFIX vds: <https://w3id.org/vds/>
+PREFIX dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hazard: <https://w3id.org/climate-change-kg/data/hazard-types/>
+PREFIX mip: <https://w3id.org/climate-change-kg/data/variables/mip/>
+PREFIX ex: <https://example.org/cliso-examples/>
+
+SELECT ?assessment ?request ?risk ?level ?dataset WHERE {
+  ?assessment a cliso:Assessment ; cliso:assessesRisk ?risk .
+  OPTIONAL { ?assessment cliso:answersRequest ?request . }
+  OPTIONAL { ?risk cliso:hasRiskLevel ?level . }
+  OPTIONAL { ?assessment cliso:usesDataset ?dataset . }
+}

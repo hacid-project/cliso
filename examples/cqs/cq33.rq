@@ -1,0 +1,21 @@
+# CQ33. Which observational datasets provide a variable (here: tasmax) for an area and period (England,
+# 1981-2000), and how were they produced (process type and inputs)?
+PREFIX cliso: <https://w3id.org/cliso/>
+PREFIX vds: <https://w3id.org/vds/>
+PREFIX dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hazard: <https://w3id.org/climate-change-kg/data/hazard-types/>
+PREFIX mip: <https://w3id.org/climate-change-kg/data/variables/mip/>
+PREFIX ex: <https://example.org/cliso-examples/>
+
+SELECT ?dataset ?process ?processType ?input WHERE {
+  ?dataset a cliso:ObservationalDataset ; vds:isSpecializationOfVariable mip:tasmax ;
+    vds:hasApproximateRegion ex:england , ?period .
+  ?period vds:hasStartDateTime ?start ; vds:hasEndDateTime ?end .
+  FILTER (?start <= "1981-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>
+       && ?end >= "2001-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>)
+  ?process vds:hasOutput ?dataset ; a ?processType .
+  ?processType rdfs:subClassOf cliso:ObservationalDataProduction .
+  FILTER (?processType != cliso:ObservationalDataProduction)
+  OPTIONAL { ?process vds:hasInput ?input . }
+}
