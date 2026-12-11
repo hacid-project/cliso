@@ -1,0 +1,20 @@
+# CQ30. Which assets, area, hazard and impact types, time horizon and risk tolerance does a request concern?
+PREFIX cliso: <https://w3id.org/cliso/>
+PREFIX vds: <https://w3id.org/vds/>
+PREFIX dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hazard: <https://w3id.org/climate-change-kg/data/hazard-types/>
+PREFIX mip: <https://w3id.org/climate-change-kg/data/variables/mip/>
+PREFIX ex: <https://example.org/cliso-examples/>
+
+SELECT ?request ?asset ?area ?hazardType ?impactType ?horizon ?scenario ?warmingLevel ?tolerance WHERE {
+  ?request a cliso:Request .
+  OPTIONAL { ?request cliso:concernsAsset ?asset . }
+  OPTIONAL { ?request cliso:concernsArea ?area . }
+  OPTIONAL { ?request cliso:concernsHazardType ?hazardType . }
+  OPTIONAL { ?request cliso:concernsImpactType ?impactType . }
+  OPTIONAL { ?request cliso:hasTimeHorizon ?horizon . }
+  OPTIONAL { ?request cliso:refersToScenario ?scenario . }
+  OPTIONAL { ?request cliso:refersToGlobalWarmingLevel ?warmingLevel . }
+  OPTIONAL { ?request cliso:hasRiskTolerance ?tolerance . }
+}

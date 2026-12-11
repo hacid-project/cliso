@@ -1,0 +1,56 @@
+# CliSO 3.1 example: observational datasets, their production, a phenomenon they record, the baseline of an
+# anomaly and a bias correction (story S4 of the CliSO paper). Uses the entities of heat-risk.ttl.
+@prefix cliso:   <https://w3id.org/cliso/> .
+@prefix vds:     <https://w3id.org/vds/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix mip:     <https://w3id.org/climate-change-kg/data/variables/mip/> .
+@prefix ex:      <https://example.org/cliso-examples/> .
+
+ex:uk a vds:Region ; rdfs:label "United Kingdom"@en .
+ex:period1960to2023 a vds:TemporalRegion ;
+    vds:hasStartDateTime "1960-01-01T00:00:00Z"^^xsd:dateTime ; vds:hasEndDateTime "2024-01-01T00:00:00Z"^^xsd:dateTime .
+ex:period1940to2023 a vds:TemporalRegion ;
+    vds:hasStartDateTime "1940-01-01T00:00:00Z"^^xsd:dateTime ; vds:hasEndDateTime "2024-01-01T00:00:00Z"^^xsd:dateTime .
+
+# station series -> gridded analysis
+ex:stationNetwork a cliso:InSituObservation ; rdfs:label "UK land surface stations"@en ;
+    vds:hasOutput ex:stationTasmax .
+ex:stationTasmax a cliso:ObservationalDataset ; rdfs:label "station series of daily maximum temperature"@en ;
+    vds:isSpecializationOfVariable mip:tasmax .
+ex:hadukGridAnalysis a cliso:GriddedObservationalAnalysis ; rdfs:label "HadUK-Grid gridding"@en ;
+    vds:hasInput ex:stationTasmax ;
+    vds:hasOutput ex:hadukGridTasmax .
+ex:hadukGridTasmax a cliso:ObservationalDataset ; rdfs:label "HadUK-Grid daily maximum temperature (1 km)"@en ;
+    vds:isSpecializationOfVariable mip:tasmax ;
+    vds:hasApproximateRegion ex:uk , ex:england , ex:period1960to2023 ;
+    cliso:recordsPhenomenon ex:heatwaveJuly2022 .
+
+# reanalysis
+ex:era5Production a cliso:Reanalysis ; rdfs:label "ERA5 reanalysis"@en ;
+    vds:hasOutput ex:era5Tasmax .
+ex:era5Tasmax a cliso:ObservationalDataset ; rdfs:label "ERA5 daily maximum temperature"@en ;
+    vds:isSpecializationOfVariable mip:tasmax ;
+    vds:hasApproximateRegion ex:uk , ex:england , ex:period1940to2023 ;
+    cliso:recordsPhenomenon ex:heatwaveJuly2022 .
+
+# an anomaly with its baseline period (as in the probabilistic projections of UKCP18)
+ex:tasmaxAnom1981to2000 a vds:AbsoluteAnomaly ; rdfs:label "tasmax anomaly with respect to 1981-2000"@en ;
+    vds:isAnomalyOf mip:tasmax ;
+    vds:hasBaselineRegion ex:period1981to2000 .
+ex:period1981to2000 a vds:TemporalRegion ;
+    vds:hasStartDateTime "1981-01-01T00:00:00Z"^^xsd:dateTime ; vds:hasEndDateTime "2001-01-01T00:00:00Z"^^xsd:dateTime .
+
+# bias correction of a projection against an observational dataset
+ex:biasCorrectionQM a cliso:BiasCorrection ; rdfs:label "quantile mapping against HadUK-Grid, 1981-2000"@en ;
+    vds:hasInput ex:ukcp18LocalTasmax ;
+    cliso:hasReferenceDataset ex:hadukGridTasmax ;
+    vds:hasOutput ex:ukcp18LocalTasmaxBC .
+ex:ukcp18LocalTasmax a cliso:Projection ; rdfs:label "UKCP18 local projections (2.2 km), daily tasmax, RCP8.5"@en ;
+    vds:isSpecializationOfVariable mip:tasmax .
+ex:ukcp18LocalTasmaxBC a cliso:Projection ; rdfs:label "the same, bias-corrected"@en ;
+    vds:isSpecializationOfVariable mip:tasmax .
+
+# a variable that quantifies a recurring phenomenon
+ex:ENSO a cliso:ClimatePhenomenon ; rdfs:label "El Niño-Southern Oscillation"@en .
+ex:ONI a vds:Variable ; rdfs:label "Oceanic Niño Index"@en ; cliso:quantifiesPhenomenon ex:ENSO .

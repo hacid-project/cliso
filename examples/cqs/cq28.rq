@@ -1,0 +1,19 @@
+# CQ28. Which indicators, and which datasets providing them (or the variables they are derived from), are
+# relevant to the risk of a given impact type for a given asset type?
+PREFIX cliso: <https://w3id.org/cliso/>
+PREFIX vds: <https://w3id.org/vds/>
+PREFIX dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hazard: <https://w3id.org/climate-change-kg/data/hazard-types/>
+PREFIX mip: <https://w3id.org/climate-change-kg/data/variables/mip/>
+PREFIX ex: <https://example.org/cliso-examples/>
+
+SELECT DISTINCT ?hazardType ?indicator ?variable ?dataset WHERE {
+  VALUES (?assetType ?impactType) { (ex:OlderPeople ex:HeatRelatedIllnessAndDeath) }
+  ?assetType cliso:potentiallySuffersImpactType ?impactType .
+  ?hazardType cliso:hasPotentialImpactType ?impactType ; cliso:hasIndicator ?indicator .
+  OPTIONAL {
+    ?indicator vds:derivedFromVariable* ?variable .
+    ?dataset a vds:Dataset ; vds:isSpecializationOfVariable ?variable .
+  }
+}
