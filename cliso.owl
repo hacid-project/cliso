@@ -9,6 +9,7 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:dcat="http://www.w3.org/ns/dcat#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/cliso">
         <owl:versionIRI rdf:resource="https://w3id.org/cliso/3.1.0/"/>
@@ -104,6 +105,18 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#relatedMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#relatedMatch"/>
     
 
 
@@ -1373,6 +1386,7 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     <owl:Class rdf:about="https://w3id.org/cliso/ObservationalDataProduction">
         <rdfs:subClassOf rdf:resource="https://w3id.org/vds/DataGeneratingProcess"/>
         <rdfs:comment xml:lang="en">A process that generates an observational dataset.</rdfs:comment>
+        <skos:relatedMatch rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
         <rdfs:isDefinedBy rdf:resource="https://w3id.org/cliso"/>
         <rdfs:label xml:lang="en">Observational Data Production</rdfs:label>
     </owl:Class>
@@ -1384,6 +1398,7 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     <owl:Class rdf:about="https://w3id.org/cliso/ObservationalDataset">
         <rdfs:subClassOf rdf:resource="https://w3id.org/vds/Dataset"/>
         <rdfs:comment xml:lang="en">A dataset whose values are derived from observations of the climate system, directly (e.g., station series) or through analysis or assimilation (e.g., gridded observations, reanalyses). Sensors and platforms are left to SOSA/SSN.</rdfs:comment>
+        <skos:closeMatch rdf:resource="http://www.w3.org/ns/sosa/ObservationCollection"/>
         <rdfs:isDefinedBy rdf:resource="https://w3id.org/cliso"/>
         <rdfs:label xml:lang="en">Observational Dataset</rdfs:label>
     </owl:Class>

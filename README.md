@@ -72,7 +72,10 @@ removed, so the data described with 3.0.2 remain valid.
   `cliso:Simulation`, but not a climate simulation). `cliso:BiasCorrection` (⊑ `cliso:StatisticalProjectionTransformation`)
   with `cliso:hasReferenceDataset` (⊑ `vds:hasInput`). `cliso:recordsPhenomenon` (dataset → phenomenon) and
   `cliso:quantifiesPhenomenon` (variable → phenomenon), ⊑ `dul:associatedWith`, with their inverses. Sensors and
-  platforms are left to SOSA/SSN.
+  platforms are left to SOSA/SSN: `cliso:ObservationalDataset` is mapped to `sosa:ObservationCollection`
+  (`skos:closeMatch`) and `cliso:ObservationalDataProduction` to `sosa:Observation` (`skos:relatedMatch`), as
+  annotations. The general alignments (PROV-O, DCAT, RDF Data Cube, OWL-Time, GeoSPARQL, QUDT, SOSA for variables)
+  are in the alignment module of VDS (`https://w3id.org/vds/alignments`, since VDS 2.3.0).
 
 Checks (2026-12-11): DUL, VDS 2.2.0 and CliSO 3.1.0 are consistent and coherent for HermiT, also with the
 [examples](examples/) (a risk assessment and observational datasets), on which the SPARQL queries of the new

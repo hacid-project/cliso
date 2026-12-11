@@ -5,6 +5,8 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix vds: <https://w3id.org/vds/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -24,6 +26,10 @@ dcterms:title a owl:AnnotationProperty .
 vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:relatedMatch a owl:AnnotationProperty .
 
 dcat:keyword a owl:AnnotationProperty .
 
@@ -745,7 +751,8 @@ cliso:ObservationalDataset a owl:Class ;
     rdfs:label "Observational Dataset"@en ;
     rdfs:comment "A dataset whose values are derived from observations of the climate system, directly (e.g., station series) or through analysis or assimilation (e.g., gridded observations, reanalyses). Sensors and platforms are left to SOSA/SSN."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:Dataset .
+    rdfs:subClassOf vds:Dataset ;
+    skos:closeMatch sosa:ObservationCollection .
 
 cliso:StatisticalProjectionTransformation a owl:Class ;
     rdfs:label "Statistical Projection Transformation"@en ;
@@ -813,7 +820,8 @@ cliso:ObservationalDataProduction a owl:Class ;
     rdfs:label "Observational Data Production"@en ;
     rdfs:comment "A process that generates an observational dataset."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:DataGeneratingProcess .
+    rdfs:subClassOf vds:DataGeneratingProcess ;
+    skos:relatedMatch sosa:Observation .
 
 cliso:Request a owl:Class ;
     rdfs:label "Request"@en ;
