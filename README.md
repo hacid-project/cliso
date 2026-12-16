@@ -49,7 +49,7 @@ CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and r
 
 ## Changes in 3.1.1
 
-A patch version: the two SKOS mappings to SOSA are dropped.
+A patch version: the two SKOS mappings to SOSA are dropped, and the provenance of the ontology no longer uses PROV-O.
 
 - **No mapping to SOSA.** The two SKOS mappings of 3.1.0, `cliso:ObservationalDataset skos:closeMatch
   sosa:ObservationCollection` and `cliso:ObservationalDataProduction skos:relatedMatch sosa:Observation`, are dropped,
@@ -62,6 +62,11 @@ A patch version: the two SKOS mappings to SOSA are dropped.
 - **No SKOS term, no SKOS import.** CliSO declares no SKOS term again, and imports only DUL and VDS. (A draft of this
   version imported SKOS, in its OWL DL subset, so that the two mappings were object property assertions as SKOS
   defines them; it was not released.)
+- **Provenance with `dcterms:replaces`** only: the ontology replaces CCSO 2.1, by its version IRI
+  (`https://w3id.org/hacid/onto/ccso/2.1/`; was `dcterms:replaces` CCSO and `prov:wasRevisionOf` its version 2.1).
+  PROV-O defines `prov:wasRevisionOf` as an object property (as well as an annotation property, which keeps PROV-O
+  itself out of OWL 2 DL), and `prov:wasDerivedFrom`, declared and unused, as an object property only: CliSO no longer
+  declares or uses any PROV term, as VDS 2.4.0.
 
 Checks (2026-12-16): DUL, VDS 2.4.0 (to be released, branch `claude/vds-owl-alignments` of VDS) and CliSO 3.1.1 are in
 OWL 2 DL (ROBOT 1.9.6) and are consistent and coherent for HermiT; the competency questions give the same results on

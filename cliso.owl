@@ -1,7 +1,6 @@
 <?xml version="1.0"?>
 <rdf:RDF xmlns="https://w3id.org/cliso/"
      xml:base="https://w3id.org/cliso"
-     xmlns:prov="http://www.w3.org/ns/prov#"
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -15,8 +14,7 @@
         <owl:priorVersion rdf:resource="https://w3id.org/cliso/3.1.0/"/>
         <owl:imports rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl"/>
         <owl:imports rdf:resource="https://w3id.org/vds"/>
-        <terms:replaces rdf:resource="https://w3id.org/hacid/onto/ccso"/>
-        <prov:wasRevisionOf rdf:resource="https://w3id.org/hacid/onto/ccso/2.1/"/>
+        <terms:replaces rdf:resource="https://w3id.org/hacid/onto/ccso/2.1/"/>
         <vann:preferredNamespacePrefix>cliso</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/cliso/</vann:preferredNamespaceUri>
         <owl:versionInfo>3.1.1</owl:versionInfo>
@@ -119,16 +117,6 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     
 
 
-    <!-- http://www.w3.org/ns/prov#wasDerivedFrom -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#wasDerivedFrom"/>
-    
-
-
-    <!-- http://www.w3.org/ns/prov#wasRevisionOf -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#wasRevisionOf"/>
-    
 
 
     <!-- 

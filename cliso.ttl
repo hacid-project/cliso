@@ -3,7 +3,6 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix vds: <https://w3id.org/vds/> .
@@ -28,10 +27,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 dcat:keyword a owl:AnnotationProperty .
 
 dcat:theme a owl:AnnotationProperty .
-
-prov:wasDerivedFrom a owl:AnnotationProperty .
-
-prov:wasRevisionOf a owl:AnnotationProperty .
 
 cliso:Aggregation a owl:Class ;
     rdfs:label "Aggregation"@en ;
@@ -934,7 +929,7 @@ cliso:ImpactType a owl:Class ;
         <https://orcid.org/0000-0003-2928-9496> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-16"^^xsd:date ;
-    dcterms:replaces <https://w3id.org/hacid/onto/ccso> ;
+    dcterms:replaces <https://w3id.org/hacid/onto/ccso/2.1/> ;
     dcterms:title "CliSO: Climate Services Ontology"@en ;
     vann:preferredNamespacePrefix "cliso" ;
     vann:preferredNamespaceUri "https://w3id.org/cliso/" ;
@@ -959,6 +954,5 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
         "climate risk"@en,
         "climate services"@en,
         "climate variables"@en ;
-    dcat:theme "Climate services"@en ;
-    prov:wasRevisionOf <https://w3id.org/hacid/onto/ccso/2.1/> .
+    dcat:theme "Climate services"@en .
 
