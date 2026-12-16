@@ -49,7 +49,7 @@ CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and r
 
 ## Changes in 3.1.1
 
-A patch version: the two SKOS mappings to SOSA are dropped, and the provenance of the ontology no longer uses PROV-O.
+A patch version: the two SKOS mappings to SOSA are dropped, and the header of the ontology no longer uses PROV-O and DCAT.
 
 - **No mapping to SOSA.** The two SKOS mappings of 3.1.0, `cliso:ObservationalDataset skos:closeMatch
   sosa:ObservationCollection` and `cliso:ObservationalDataProduction skos:relatedMatch sosa:Observation`, are dropped,
@@ -67,6 +67,10 @@ A patch version: the two SKOS mappings to SOSA are dropped, and the provenance o
   PROV-O defines `prov:wasRevisionOf` as an object property (as well as an annotation property, which keeps PROV-O
   itself out of OWL 2 DL), and `prov:wasDerivedFrom`, declared and unused, as an object property only: CliSO no longer
   declares or uses any PROV term, as VDS 2.4.0.
+- **No DCAT keywords and theme** in the header: the five `dcat:keyword` and the `dcat:theme` ("Climate services", a
+  literal) are dropped, with their declarations as annotation properties. DCAT 3 defines `dcat:keyword` as a datatype
+  property and `dcat:theme` as an object property whose values are concepts; the header of an ontology keeps to
+  annotation properties. The keywords stay in `CITATION.cff`, for the catalogues.
 
 Checks (2026-12-16): DUL, VDS 2.4.0 (to be released, branch `claude/vds-owl-alignments` of VDS) and CliSO 3.1.1 are in
 OWL 2 DL (ROBOT 1.9.6) and are consistent and coherent for HermiT; the competency questions give the same results on

@@ -6,7 +6,6 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:dcat="http://www.w3.org/ns/dcat#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/cliso">
@@ -36,12 +35,6 @@ Overall, the Climate Services Ontology serves as a vital tool for organizing cli
 
 CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso.</rdfs:comment>
         <rdfs:label xml:lang="en">CliSO: Climate Services Ontology</rdfs:label>
-        <dcat:keyword xml:lang="en">climate model simulations</dcat:keyword>
-        <dcat:keyword xml:lang="en">climate models</dcat:keyword>
-        <dcat:keyword xml:lang="en">climate risk</dcat:keyword>
-        <dcat:keyword xml:lang="en">climate services</dcat:keyword>
-        <dcat:keyword xml:lang="en">climate variables</dcat:keyword>
-        <dcat:theme xml:lang="en">Climate services</dcat:theme>
     </owl:Ontology>
     
 
@@ -102,18 +95,6 @@ CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https:
     <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
-    
-
-
-    <!-- http://www.w3.org/ns/dcat#keyword -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/dcat#keyword"/>
-    
-
-
-    <!-- http://www.w3.org/ns/dcat#theme -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/dcat#theme"/>
     
 
 
