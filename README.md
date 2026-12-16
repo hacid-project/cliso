@@ -45,7 +45,7 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
   aligns them to DUL in its own module (`https://w3id.org/climate-change-kg/onto/vocabularies-dul`).
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
-CliSO and declares each CCSO term deprecated, equivalent to its CliSO term and replaced by it.
+CliSO and declares each CCSO term deprecated (`owl:deprecated`) and equivalent to its CliSO term.
 
 ## Changes in 3.1.1
 
@@ -71,6 +71,10 @@ A patch version: the two SKOS mappings to SOSA are dropped, and the header of th
   literal) are dropped, with their declarations as annotation properties. DCAT 3 defines `dcat:keyword` as a datatype
   property and `dcat:theme` as an object property whose values are concepts; the header of an ontology keeps to
   annotation properties. The keywords stay in `CITATION.cff`, for the catalogues.
+- **Bridge** (`legacy/hacid-ccso`): the 80 links of `dcterms:isReplacedBy`, from each CCSO term to its CliSO term and
+  from CCSO to CliSO, are dropped. Dublin Core gives the property no OWL kind, the bridge used it undeclared, and the
+  KG declares it as an object property; each CCSO term stays deprecated and equivalent to its CliSO term, which says
+  the same.
 
 Checks (2026-12-16): DUL, VDS 2.4.0 (to be released, branch `claude/vds-owl-alignments` of VDS) and CliSO 3.1.1 are in
 OWL 2 DL (ROBOT 1.9.6) and are consistent and coherent for HermiT; the competency questions give the same results on
