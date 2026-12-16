@@ -5,8 +5,6 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix vds: <https://w3id.org/vds/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -747,8 +745,7 @@ cliso:ObservationalDataset a owl:Class ;
     rdfs:label "Observational Dataset"@en ;
     rdfs:comment "A dataset whose values are derived from observations of the climate system, directly (e.g., station series) or through analysis or assimilation (e.g., gridded observations, reanalyses). Sensors and platforms are left to SOSA/SSN."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:Dataset ;
-    skos:closeMatch sosa:ObservationCollection .
+    rdfs:subClassOf vds:Dataset .
 
 cliso:StatisticalProjectionTransformation a owl:Class ;
     rdfs:label "Statistical Projection Transformation"@en ;
@@ -816,8 +813,7 @@ cliso:ObservationalDataProduction a owl:Class ;
     rdfs:label "Observational Data Production"@en ;
     rdfs:comment "A process that generates an observational dataset."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:DataGeneratingProcess ;
-    skos:relatedMatch sosa:Observation .
+    rdfs:subClassOf vds:DataGeneratingProcess .
 
 cliso:Request a owl:Class ;
     rdfs:label "Request"@en ;
@@ -937,7 +933,7 @@ cliso:ImpactType a owl:Class ;
     dcterms:creator <https://orcid.org/0000-0002-5074-2112>,
         <https://orcid.org/0000-0003-2928-9496> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-14"^^xsd:date ;
+    dcterms:modified "2026-12-16"^^xsd:date ;
     dcterms:replaces <https://w3id.org/hacid/onto/ccso> ;
     dcterms:title "CliSO: Climate Services Ontology"@en ;
     vann:preferredNamespacePrefix "cliso" ;
@@ -954,7 +950,6 @@ Overall, the Climate Services Ontology serves as a vital tool for organizing cli
 
 CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
     owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
-        <http://www.w3.org/2004/02/skos/core>,
         <https://w3id.org/vds> ;
     owl:priorVersion <https://w3id.org/cliso/3.1.0/> ;
     owl:versionIRI <https://w3id.org/cliso/3.1.1/> ;
