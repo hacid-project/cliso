@@ -74,7 +74,8 @@ and it gives the DOI of CliSO.
   property and `dcat:theme` as an object property whose values are concepts, not literals; neither is among the
   header properties that WIDOCO lists. The keywords stay in `CITATION.cff`, for the catalogues.
 - **DOI in the header**: `bibo:doi` gives the DOI of all versions, 10.5281/zenodo.24715700, the property that WIDOCO
-  recommends. BIBO defines it as a datatype property, and CliSO declares it so.
+  recommends, declared as an annotation property, as is common practice. BIBO defines it as a datatype property: the
+  checks read it as such.
 - **Bridge** (`legacy/hacid-ccso`): `dcterms:isReplacedBy`, used undeclared, is declared as an annotation property, as
   is common practice for the link from a deprecated term to its replacement. Its 80 links, from each CCSO term to its
   CliSO term and from CCSO to CliSO, are unchanged. The KG declares it as an object property (Dublin Core gives it no
