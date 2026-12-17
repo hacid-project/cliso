@@ -5,6 +5,8 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:isReplacedBy a owl:AnnotationProperty .
+
 oldccso:Aggregation a owl:Class ;
     rdfs:label "Aggregation"@en ;
     dcterms:isReplacedBy cliso:Aggregation ;
@@ -564,7 +566,7 @@ oldccso:usesModel a owl:ObjectProperty ;
         <https://orcid.org/0000-0003-2928-9496> ;
     dcterms:isReplacedBy <https://w3id.org/cliso> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-30"^^xsd:date ;
+    dcterms:modified "2026-12-17"^^xsd:date ;
     rdfs:comment "Deprecated. This module of the HACID ontology network now continues as CliSO: Climate Services Ontology (https://w3id.org/cliso, version 3.0), based directly on DOLCE+DnS Ultralite. This bridge imports it and declares each term of the old namespace (https://w3id.org/hacid/onto/ccso/) deprecated and equivalent to the term that replaces it, so that data and queries that use the old IRIs keep their meaning. Version 2.1 of the module, as it was last published here, is https://w3id.org/hacid/onto/ccso/2.1/."@en ;
     owl:deprecated true ;
     owl:imports <https://w3id.org/cliso> ;

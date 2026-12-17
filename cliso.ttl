@@ -1,12 +1,9 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
 @prefix cliso: <https://w3id.org/cliso/> .
-@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix vds: <https://w3id.org/vds/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -23,21 +20,11 @@ dcterms:replaces a owl:AnnotationProperty .
 
 dcterms:title a owl:AnnotationProperty .
 
+bibo:doi a owl:AnnotationProperty .
+
 vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
-
-skos:closeMatch a owl:AnnotationProperty .
-
-skos:relatedMatch a owl:AnnotationProperty .
-
-dcat:keyword a owl:AnnotationProperty .
-
-dcat:theme a owl:AnnotationProperty .
-
-prov:wasDerivedFrom a owl:AnnotationProperty .
-
-prov:wasRevisionOf a owl:AnnotationProperty .
 
 cliso:Aggregation a owl:Class ;
     rdfs:label "Aggregation"@en ;
@@ -751,8 +738,7 @@ cliso:ObservationalDataset a owl:Class ;
     rdfs:label "Observational Dataset"@en ;
     rdfs:comment "A dataset whose values are derived from observations of the climate system, directly (e.g., station series) or through analysis or assimilation (e.g., gridded observations, reanalyses). Sensors and platforms are left to SOSA/SSN."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:Dataset ;
-    skos:closeMatch sosa:ObservationCollection .
+    rdfs:subClassOf vds:Dataset .
 
 cliso:StatisticalProjectionTransformation a owl:Class ;
     rdfs:label "Statistical Projection Transformation"@en ;
@@ -820,8 +806,7 @@ cliso:ObservationalDataProduction a owl:Class ;
     rdfs:label "Observational Data Production"@en ;
     rdfs:comment "A process that generates an observational dataset."@en ;
     rdfs:isDefinedBy <https://w3id.org/cliso> ;
-    rdfs:subClassOf vds:DataGeneratingProcess ;
-    skos:relatedMatch sosa:Observation .
+    rdfs:subClassOf vds:DataGeneratingProcess .
 
 cliso:Request a owl:Class ;
     rdfs:label "Request"@en ;
@@ -941,9 +926,10 @@ cliso:ImpactType a owl:Class ;
     dcterms:creator <https://orcid.org/0000-0002-5074-2112>,
         <https://orcid.org/0000-0003-2928-9496> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-11"^^xsd:date ;
-    dcterms:replaces <https://w3id.org/hacid/onto/ccso> ;
+    dcterms:modified "2026-12-17"^^xsd:date ;
+    dcterms:replaces <https://w3id.org/hacid/onto/ccso/2.1/> ;
     dcterms:title "CliSO: Climate Services Ontology"@en ;
+    bibo:doi "10.5281/zenodo.24715700" ;
     vann:preferredNamespacePrefix "cliso" ;
     vann:preferredNamespaceUri "https://w3id.org/cliso/" ;
     rdfs:comment """The Climate Services Ontology (CliSO) is a comprehensive framework designed to facilitate the representation and integration of diverse climate-related data and knowledge. This ontology encompasses key concepts related to climate models, simulations, datasets, variables, and scenarios, along with their associated characteristics. CliSO enables structured and standardized descriptions of these elements, promoting interoperability and data sharing among various stakeholders in climate science.
@@ -959,14 +945,7 @@ Overall, the Climate Services Ontology serves as a vital tool for organizing cli
 CliSO was the Core Climate Services Ontology (CCSO) of the HACID project (https://w3id.org/hacid/onto/ccso, version 2.1); it was renamed because https://w3id.org/ccso/ and the prefix ccso: are used by an unrelated ontology. Version 3.0 continues the versions of CCSO under its new name and namespace: it is based directly on DOLCE+DnS Ultralite (DUL) and on VDS, in place of the HACID top-level and data module. The old IRIs are deprecated, and declared equivalent to the new ones by https://w3id.org/hacid/onto/ccso."""@en ;
     owl:imports <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl>,
         <https://w3id.org/vds> ;
-    owl:priorVersion <https://w3id.org/cliso/3.0.2/> ;
-    owl:versionIRI <https://w3id.org/cliso/3.1.0/> ;
-    owl:versionInfo "3.1.0" ;
-    dcat:keyword "climate model simulations"@en,
-        "climate models"@en,
-        "climate risk"@en,
-        "climate services"@en,
-        "climate variables"@en ;
-    dcat:theme "Climate services"@en ;
-    prov:wasRevisionOf <https://w3id.org/hacid/onto/ccso/2.1/> .
+    owl:priorVersion <https://w3id.org/cliso/3.1.0/> ;
+    owl:versionIRI <https://w3id.org/cliso/3.1.1/> ;
+    owl:versionInfo "3.1.1" .
 
