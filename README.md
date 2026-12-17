@@ -45,11 +45,13 @@ Version 3.0 continues the versions of CCSO. Its changes, with respect to CCSO 2.
   aligns them to DUL in its own module (`https://w3id.org/climate-change-kg/onto/vocabularies-dul`).
 
 [`legacy/hacid-ccso.ttl`](legacy/hacid-ccso.ttl) (and `.owl`) is the bridge to be served at the old IRI: it imports
-CliSO and declares each CCSO term deprecated (`owl:deprecated`) and equivalent to its CliSO term.
+CliSO and declares each CCSO term deprecated (`owl:deprecated`), equivalent to its CliSO term and replaced by it
+(`dcterms:isReplacedBy`).
 
 ## Changes in 3.1.1
 
-A patch version: the two SKOS mappings to SOSA are dropped, and the header of the ontology no longer uses PROV-O and DCAT.
+A patch version: the two SKOS mappings to SOSA are dropped, the header of the ontology no longer uses PROV-O and DCAT,
+and it gives the DOI of CliSO.
 
 - **No mapping to SOSA.** The two SKOS mappings of 3.1.0, `cliso:ObservationalDataset skos:closeMatch
   sosa:ObservationCollection` and `cliso:ObservationalDataProduction skos:relatedMatch sosa:Observation`, are dropped,
@@ -69,15 +71,19 @@ A patch version: the two SKOS mappings to SOSA are dropped, and the header of th
   declares or uses any PROV term, as VDS 2.4.0.
 - **No DCAT keywords and theme** in the header: the five `dcat:keyword` and the `dcat:theme` ("Climate services", a
   literal) are dropped, with their declarations as annotation properties. DCAT 3 defines `dcat:keyword` as a datatype
-  property and `dcat:theme` as an object property whose values are concepts; the header of an ontology keeps to
-  annotation properties. The keywords stay in `CITATION.cff`, for the catalogues.
-- **Bridge** (`legacy/hacid-ccso`): the 80 links of `dcterms:isReplacedBy`, from each CCSO term to its CliSO term and
-  from CCSO to CliSO, are dropped. Dublin Core gives the property no OWL kind, the bridge used it undeclared, and the
-  KG declares it as an object property; each CCSO term stays deprecated and equivalent to its CliSO term, which says
-  the same.
+  property and `dcat:theme` as an object property whose values are concepts, not literals; neither is among the
+  header properties that WIDOCO lists. The keywords stay in `CITATION.cff`, for the catalogues.
+- **DOI in the header**: `bibo:doi` gives the DOI of all versions, 10.5281/zenodo.24715700, the property that WIDOCO
+  recommends. BIBO defines it as a datatype property, and CliSO declares it so.
+- **Bridge** (`legacy/hacid-ccso`): `dcterms:isReplacedBy`, used undeclared, is declared as an annotation property, as
+  is common practice for the link from a deprecated term to its replacement. Its 80 links, from each CCSO term to its
+  CliSO term and from CCSO to CliSO, are unchanged. The KG declares it as an object property (Dublin Core gives it no
+  OWL kind): the checks of the ontologies the KG loads read it as such.
 
-Checks (2026-12-16): DUL, VDS 2.4.0 (to be released, branch `claude/vds-owl-alignments` of VDS) and CliSO 3.1.1 are in
-OWL 2 DL (ROBOT 1.9.6) and are consistent and coherent for HermiT; the competency questions give the same results on
+Checks (2026-12-17): DUL, VDS 2.4.0 (to be released, branch `claude/vds-owl-alignments` of VDS) and CliSO 3.1.1 are in
+OWL 2 DL (ROBOT 1.9.6) and are consistent and coherent for HermiT; so is the bridge, with `dcterms:isReplacedBy` and
+`bibo:doi` read as the KG and BIBO define them (`notes/ontology-decoupling/check_punning.py` of the CCKG manuscript
+repository); the competency questions give the same results on
 the [examples](examples/) (`examples/cq-results.md` regenerated with VDS 2.4.0: only the numbers of triples change).
 
 Release steps after the merge: the `v3.1.1` tag and GitHub release, from which Zenodo creates the version DOI.
